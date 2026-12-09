@@ -1,0 +1,7 @@
+---
+import {getCollection, render} from 'astro:content';
+import Editorial from '../../layouts/EditorialLayout.astro';
+export async function getStaticPaths(){return (await getCollection('publicaciones',({data})=>!data.draft)).map(entry=>({params:{slug:entry.id},props:{entry}}));}
+const {entry}=Astro.props; const {Content}=await render(entry);
+---
+<Editorial {...entry.data}><Content/></Editorial>

@@ -8,13 +8,14 @@ Reconstrucción estática de `scriptorium.com.ar` basada exclusivamente en nueve
 - Tailwind CSS 4 como sistema principal de estilos y design tokens en `src/styles/global.css`.
 - TypeScript estricto para contenido y componentes.
 - React sólo en la isla interactiva de filtrado de publicaciones (`FilterGrid.tsx`).
-- Contenido centralizado y tipado en `src/data/content.ts`.
+- Artículos, publicaciones y reseñas editables como Markdown mediante Astro Content Collections en `src/content/`.
 - Medios originales servidos localmente desde `public/assets/images/`.
 
 ```text
 src/
   components/    cabecera, pie, héroes, grillas e isla React
-  data/          contenido estructurado
+  content/       artículos, publicaciones y reseñas en Markdown
+  data/          datos históricos legados sin fuente Markdown completa
   layouts/       HTML, SEO y estructura compartida
   pages/         rutas estáticas
   styles/        tokens y estilos globales
@@ -51,6 +52,10 @@ El build de producción se genera en `dist/`.
 | `/la-edad-media-seleccion-de-cronologias/` | Artículo individual |
 
 Componentes compartidos: `BaseLayout`, `Header`, `Footer`, `PageHero`, `CardGrid` y `FilterGrid`.
+
+## Edición de contenido
+
+Las personas editoras sólo necesitan crear o modificar archivos `.md`. La guía completa, los campos disponibles y un ejemplo están en [`docs/EDICION-DE-CONTENIDO.md`](docs/EDICION-DE-CONTENIDO.md).
 
 ## Decisiones técnicas
 
