@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/BaseLayout.astro';import CardGrid from '../components/CardGrid.astro';import {articles,issues,reviews} from '../data/content';
+---
+<Base title="SCRIPTORIUM – Viviendo la historia medieval, juntos.">
+ <section class="relative min-h-[560px] overflow-hidden bg-black"><img src="/assets/images/scriptorium_039-scaled.jpg" alt="Última publicación de Scriptorium" class="absolute inset-0 h-full w-full object-cover opacity-45"/><div class="relative mx-auto flex min-h-[560px] max-w-6xl items-center px-5"><div class="max-w-2xl text-white"><p class="text-sm uppercase tracking-[.3em] text-gold">Ya disponible · Nueva publicación</p><h1 class="my-4 text-5xl text-white md:text-7xl">Scriptorium n44</h1><p class="mb-8 text-lg">Les acercamos nuestro último número con una renovada selección de artículos independientes y divulgativos que se logra con el esfuerzo y la colaboración de estudiantes, investigadores, historiadores y profesores.</p><a href="/publicaciones/" class="inline-block bg-gold px-7 py-3 font-bold uppercase tracking-wider text-black">Ver publicación</a></div></div></section>
+ <section class="mx-auto max-w-4xl px-5 py-20 text-center"><p class="text-2xl font-serif leading-relaxed">SCRIPTORIUM es una publicación semestral destinada a la difusión de las múltiples manifestaciones del período medieval, desde diversas perspectivas de observación.</p></section>
+ <section class="bg-parchment py-20"><div class="mx-auto max-w-6xl px-5"><h2 class="mb-10 text-center text-4xl">Últimas publicaciones</h2><CardGrid items={issues.slice(0,6)}/></div></section>
+ <section class="mx-auto max-w-6xl px-5 py-20"><h2 class="mb-10 text-center text-4xl">Artículos</h2><CardGrid items={articles.slice(0,6)}/></section>
+ <section class="bg-neutral-100 py-20"><div class="mx-auto max-w-6xl px-5"><h2 class="mb-10 text-center text-4xl">Reseñas de libros</h2><CardGrid items={reviews.slice(0,6)}/></div></section>
+</Base>

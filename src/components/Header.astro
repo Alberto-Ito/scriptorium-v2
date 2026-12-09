@@ -1,0 +1,13 @@
+---
+const path=Astro.url.pathname;
+const nav=[['Inicio','/'],['Quienes somos','/quienes-somos/'],['Publicaciones','/publicaciones/'],['Artículos','/category/articulos/'],['Reseñas de libros','/libros/'],['Call for papers','/callforpapers/'],['Contacto','/contacto/']];
+---
+<header class="border-b border-black/10 bg-white">
+ <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
+  <a href="/" class="flex items-center gap-3"><img src="/assets/images/logo_scriptorium2.png" alt="Scriptorium" class="h-12 w-auto invert"/></a>
+  <button id="menu" class="text-2xl lg:hidden" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav id="nav" class="hidden lg:block"><ul class="flex items-center gap-6 text-[13px] uppercase tracking-wider">{nav.map(([n,h])=><li><a class:list={[path===h?'text-gold':'text-neutral-700','hover:text-gold']} href={h}>{n}</a></li>)}</ul></nav>
+ </div>
+ <script is:inline>document.querySelector('#menu')?.addEventListener('click',e=>{const n=document.querySelector('#nav');n?.classList.toggle('hidden');n?.classList.toggle('mobile-nav');e.currentTarget.setAttribute('aria-expanded',String(!n?.classList.contains('hidden')))})</script>
+</header>
+<style>.mobile-nav{display:block;padding:0 1.25rem 1rem}.mobile-nav ul{display:flex;flex-direction:column;align-items:flex-start;gap:.55rem}</style>

@@ -1,2 +1,74 @@
-# scriptorium-v2
-This is a repo for a new version of scriptorium site
+# Scriptorium
+
+Reconstrucción estática de `scriptorium.com.ar` basada exclusivamente en nueve capturas HTML y sus recursos. Los archivos WordPress de referencia se preservan fuera de este repositorio y no forman parte del despliegue.
+
+## Stack y arquitectura
+
+- Astro con salida SSG para páginas, rutas, layouts y HTML.
+- Tailwind CSS 4 como sistema principal de estilos y design tokens en `src/styles/global.css`.
+- TypeScript estricto para contenido y componentes.
+- React sólo en la isla interactiva de filtrado de publicaciones (`FilterGrid.tsx`).
+- Contenido centralizado y tipado en `src/data/content.ts`.
+- Medios originales servidos localmente desde `public/assets/images/`.
+
+```text
+src/
+  components/    cabecera, pie, héroes, grillas e isla React
+  data/          contenido estructurado
+  layouts/       HTML, SEO y estructura compartida
+  pages/         rutas estáticas
+  styles/        tokens y estilos globales
+public/assets/   recursos multimedia locales
+original/        capturas de referencia locales, no versionadas
+```
+
+## Instalación y ejecución
+
+Requiere Node.js 22 o posterior.
+
+```bash
+npm install
+npm run dev
+npm run check
+npm run build
+npm run preview
+```
+
+El build de producción se genera en `dist/`.
+
+## Inventario de páginas
+
+| Ruta | Template |
+| --- | --- |
+| `/` | Portada editorial |
+| `/quienes-somos/` | Institucional |
+| `/publicaciones/` | Galería filtrable |
+| `/category/articulos/` | Archivo de artículos |
+| `/category/articulos/page/28/` | Archivo paginado |
+| `/libros/` | Archivo de reseñas |
+| `/callforpapers/` | Página editorial |
+| `/contacto/` | Formulario |
+| `/la-edad-media-seleccion-de-cronologias/` | Artículo individual |
+
+Componentes compartidos: `BaseLayout`, `Header`, `Footer`, `PageHero`, `CardGrid` y `FilterGrid`.
+
+## Decisiones técnicas
+
+- Se descartaron el HTML, CSS y JavaScript generados por WordPress, Elementor y plugins; sólo se usaron como referencia.
+- Las rutas descargadas se reconstruyeron como páginas SSG y los patrones repetidos se convirtieron en componentes.
+- La navegación mobile usa JavaScript nativo mínimo. El filtrado usa una isla React hidratada sólo en la página que lo necesita.
+- Se preservan títulos, descriptions y canonical de las capturas disponibles; se añadieron metadatos Open Graph equivalentes.
+- Colores, tipografías y espaciados están centralizados como tokens Tailwind.
+
+## Limitaciones y diferencias documentadas
+
+- El material descargado contiene sólo nueve HTML. Muchos enlaces de listados apuntan a entradas no incluidas; no se inventaron esas páginas ni su contenido.
+- Algunas capturas contienen contenido duplicado por carruseles de WordPress. La reconstrucción muestra una sola instancia semántica de cada elemento.
+- No se descargaron todos los PDF/flipbooks enlazados remotamente. Las portadas locales se conservan, pero los visores requieren una integración futura.
+- El buscador del pie conserva su interfaz, sin backend ni índice en esta etapa.
+- El formulario conserva campos, validación e interfaz; el envío queda pendiente de un proveedor o backend.
+- No hay CMS, persistencia, analítica, hosting ni CI/CD, conforme al alcance.
+
+## Integraciones pendientes
+
+En una etapa posterior deberán definirse: destino de formularios, buscador, PDFs/flipbooks, CMS o fuente de contenido, hosting y pipeline CI/CD.

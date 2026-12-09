@@ -1,0 +1,5 @@
+---
+import Base from '../layouts/BaseLayout.astro';import Hero from '../components/PageHero.astro';import FilterGrid from '../components/FilterGrid';import {issues} from '../data/content';
+const more=['scriptorium_036-scaled.jpg','scriptorium_034-scaled.jpg','scriptorium_033-scaled.jpg','scriptorium_032.jpg','scriptorium_031-scaled.jpg','scriptorium_030-scaled.jpg','scriptorium_029.jpg','scriptorium_028-scaled.jpg','scriptorium_027.jpg','scriptorium-n26_tapa-scaled.jpg','scriptorium_025.jpg','scriptorium_024.jpg'].map((image,i)=>({title:`Scriptorium n${36-i}`,image:`/assets/images/${image}`,category:i%3===0?'Desde las cátedras':'Scriptorium'}));
+---
+<Base title="Publicaciones – SCRIPTORIUM"><Hero title="PUBLICACIONES"/><section class="mx-auto max-w-6xl px-5 py-16"><FilterGrid client:load items={[...issues,...more]}/></section></Base>
