@@ -20,7 +20,7 @@ Ejemplo:
 ---
 title: "Título del artículo"
 description: "Resumen breve para listados y buscadores."
-image: "/assets/images/nombre-de-la-imagen.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2026/01/nombre-de-la-imagen.jpg"
 imageAlt: "Descripción accesible de la imagen"
 order: 10
 category: "Artículos"
@@ -42,7 +42,7 @@ Otro párrafo con **negrita** y un [enlace](https://ejemplo.com).
 | --- | --- |
 | `title` | Título visible y SEO. |
 | `description` | Resumen opcional. |
-| `image` | Ruta de una imagen dentro de `public/assets/images`. |
+| `image` | URL de la imagen en `wp-content/uploads`, o ruta `/assets/images/...` si es nueva. |
 | `imageAlt` | Descripción de la imagen para accesibilidad. |
 | `order` | Orden editorial; los números mayores aparecen primero. |
 | `year` | Año conocido de una publicación, sin inventar día o mes. |
@@ -51,4 +51,4 @@ Otro párrafo con **negrita** y un [enlace](https://ejemplo.com).
 | `featured` | `true` para destacar el contenido. |
 | `draft` | `true` para excluirlo del sitio publicado. |
 
-Las imágenes deben subirse a `public/assets/images/`. Conviene usar nombres simples, descriptivos y sin espacios.
+Si la imagen o el PDF ya está en el sitio (`wp-content/uploads`), no la copies al repositorio: usá su URL (`https://scriptorium.com.ar/wp-content/uploads/...`). Solo los archivos nuevos se suben a `public/assets/images/` o `public/assets/pdfs/`, con nombres simples, descriptivos y sin espacios.
