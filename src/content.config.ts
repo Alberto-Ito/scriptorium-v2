@@ -13,7 +13,7 @@ const editorialSchema = z.object({
   category: z.string(),
   author: z.string().optional(),
   sourceUrl: z.url().optional(),
-  pdfUrl: z.url().optional(),
+  pdfUrl: z.string().optional(),
   pages: z.number().int().positive().optional(),
   tags: z.array(z.string()).default([]),
   featured: z.boolean().default(false),

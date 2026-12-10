@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/BaseLayout.astro';
+import Hero from '../components/PageHero.astro';
+---
+<Base title="Buscar – SCRIPTORIUM" description="Buscar en los contenidos de Scriptorium.">
+  <Hero title="BUSCAR" />
+  <section class="mx-auto max-w-4xl px-5 py-16" data-pagefind-ignore>
+    <p class="mb-8 text-neutral-600">Busca por título, autor, categoría, etiquetas o por cualquier palabra incluida en el contenido.</p>
+    <div id="search"></div>
+  </section>
+</Base>
+
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+<script src="/pagefind/pagefind-ui.js" is:inline></script>
+<script is:inline>
+  window.addEventListener('DOMContentLoaded', () => {
+    const search = new PagefindUI({
+      element: '#search',
+      showImages: true,
+      showSubResults: true,
+      autofocus: true,
+      translations: {
+        placeholder: 'Buscar en Scriptorium',
+        zero_results: 'No se encontraron resultados para [SEARCH_TERM]',
+        many_results: '[COUNT] resultados para [SEARCH_TERM]',
+        one_result: 'Un resultado para [SEARCH_TERM]',
+        clear_search: 'Limpiar',
+        load_more: 'Ver más resultados',
+        search_label: 'Buscar en el sitio',
+        filters_label: 'Filtros',
+      },
+    });
+    const term = new URLSearchParams(window.location.search).get('q');
+    if (term) search.triggerSearch(term);
+  });
+</script>
+
+<style>
+  :global(.pagefind-ui) { --pagefind-ui-primary: #262626; --pagefind-ui-text: #444; --pagefind-ui-border: #d9aa24; --pagefind-ui-tag: #f4f0e6; --pagefind-ui-border-width: 1px; --pagefind-ui-border-radius: 0; font-family: var(--font-sans); }
+</style>

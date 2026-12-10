@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
-    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build && pagefind --site dist",
+    "build:astro": "ASTRO_TELEMETRY_DISABLED=1 astro build",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
-    "check": "ASTRO_TELEMETRY_DISABLED=1 astro check"
+    "check": "ASTRO_TELEMETRY_DISABLED=1 astro check",
+    "migrate:publications": "node scripts/migrate-wordpress.ts"
   },
   "dependencies": {
     "@astrojs/react": "latest",
@@ -15,12 +17,16 @@
     "astro": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "tailwindcss": "latest"
+    "tailwindcss": "latest",
+    "turndown": "^7.2.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
     "@types/react": "latest",
     "@types/react-dom": "latest",
+    "@types/turndown": "^5.0.6",
+    "pagefind": "^1.6.0",
     "typescript": "^6.0.3"
   }
 }

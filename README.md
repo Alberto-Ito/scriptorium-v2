@@ -57,6 +57,43 @@ Componentes compartidos: `BaseLayout`, `Header`, `Footer`, `PageHero`, `CardGrid
 
 Las personas editoras sólo necesitan crear o modificar archivos `.md`. La guía completa, los campos disponibles y un ejemplo están en [`docs/EDICION-DE-CONTENIDO.md`](docs/EDICION-DE-CONTENIDO.md).
 
+## Migración desde la copia de WordPress
+
+El script `scripts/migrate-wordpress.ts` convierte publicaciones descargadas en
+`../original/site-mirror/scriptorium.com.ar` al formato de la colección Markdown.
+Lee el JSON público guardado por WordPress, recupera metadatos, taxonomías, portada,
+PDF y cantidad de páginas, y transforma el cuerpo HTML a Markdown.
+
+```bash
+# Revisar el resultado sin escribir archivos
+npm run migrate:publications -- --stdout scriptorium43
+
+# Convertir una publicación
+npm run migrate:publications -- scriptorium35
+
+# Convertir una tanda
+npm run migrate:publications -- scriptorium34 scriptorium-n33 scriptorium-n32
+
+# Reemplazar archivos Markdown existentes
+npm run migrate:publications -- --force scriptorium43
+
+# Convertir todas las publicaciones descargadas
+npm run migrate:publications -- --all --force
+```
+
+Sin `--force`, el script nunca sobrescribe un Markdown existente. Las imágenes
+destacadas se copian desde el mirror a `public/assets/images`; los archivos
+originales descargados no se modifican.
+
+## Buscador
+
+El build genera un índice estático con Pagefind. El buscador está disponible en
+`/buscar/` y no requiere servidor ni base de datos. Indexa el contenido renderizado
+dentro de `<main>`: títulos, autores, categorías, etiquetas y el cuerpo completo de
+artículos, publicaciones, reseñas y páginas informativas. El encabezado, el menú y
+el pie quedan fuera del índice. En las páginas editoriales, `categoría` y `tag`
+también se registran como filtros de Pagefind.
+
 ## Decisiones técnicas
 
 - Se descartaron el HTML, CSS y JavaScript generados por WordPress, Elementor y plugins; sólo se usaron como referencia.
