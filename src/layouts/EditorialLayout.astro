@@ -1,10 +1,10 @@
 ---
 import Base from './BaseLayout.astro';
-const {title,description,image,imageAlt='',category,author,pdfUrl,pages,tags=[]}=Astro.props;
+const {title,description,image,imageAlt='',category,author,pdfUrl,pages,tags=[],contentType='Páginas'}=Astro.props;
 ---
-<Base title={`${title} – SCRIPTORIUM`} description={description} image={image}>
+<Base title={`${title} – SCRIPTORIUM`} description={description} image={image} contentType={contentType}>
  <article>
-  <header class="bg-parchment px-5 py-16"><div class="mx-auto max-w-4xl"><p class="mb-3 text-sm uppercase tracking-wider text-gold" data-pagefind-filter={`categoría:${category}`}>{category}</p><h1 class="text-4xl leading-tight md:text-5xl" data-pagefind-meta="title">{title}</h1>{author&&<p class="mt-5 text-neutral-600">{author}</p>}</div></header>
-  <div class="content mx-auto max-w-4xl px-5 py-14"><img src={image} alt={imageAlt} class="mb-10 max-h-[620px] w-full object-contain" data-pagefind-meta="image[src]"/>{pdfUrl&&<p class="mb-10 text-center"><a href={pdfUrl} target="_blank" rel="noopener noreferrer" class="inline-block bg-gold px-7 py-3 font-bold uppercase tracking-wider !text-black">Leer o descargar número{pages?` · ${pages} páginas`:''}</a></p>}<slot/>{tags.length>0&&<div class="mt-12 border-t border-neutral-200 pt-7"><h2 class="mb-4 text-lg">Etiquetas</h2><ul class="flex flex-wrap gap-2">{tags.map((tag:string)=><li data-pagefind-filter={`tag:${tag}`}><a href={`/buscar/?q=${encodeURIComponent(tag)}`} class="inline-block rounded-full border border-gold px-3 py-1 text-sm !text-neutral-700 hover:bg-gold hover:!text-black">{tag}</a></li>)}</ul></div>}</div>
+  <header class="bg-parchment px-5 py-16"><div class="mx-auto max-w-4xl"><p class="mb-3 text-sm uppercase tracking-wider text-gold" data-pagefind-filter={`categoría:${category}`} data-pagefind-meta="category">{category}</p><h1 class="text-4xl leading-tight md:text-5xl" data-pagefind-meta="title">{title}</h1>{author&&<p class="mt-5 text-neutral-600" data-pagefind-meta="author">{author}</p>}</div></header>
+  <div class="content mx-auto max-w-4xl px-5 py-14"><img src={image} alt={imageAlt} class="mb-10 max-h-[620px] w-full object-contain" data-pagefind-meta="image[src]"/>{pdfUrl&&<p class="mb-10 text-center"><a href={pdfUrl} target="_blank" rel="noopener noreferrer" class="inline-block bg-gold px-7 py-3 font-bold uppercase tracking-wider !text-black">Leer o descargar número{pages?` · ${pages} páginas`:''}</a></p>}<div data-search-field="body"><slot/></div>{tags.length>0&&<div class="mt-12 border-t border-neutral-200 pt-7"><h2 class="mb-4 text-lg">Etiquetas</h2><ul class="flex flex-wrap gap-2">{tags.map((tag:string)=><li data-pagefind-filter={`tag:${tag}`} data-pagefind-meta="tags"><a href={`/buscar/?q=${encodeURIComponent(tag)}`} class="inline-block rounded-full border border-gold px-3 py-1 text-sm !text-neutral-700 hover:bg-gold hover:!text-black">{tag}</a></li>)}</ul></div>}</div>
  </article>
 </Base>

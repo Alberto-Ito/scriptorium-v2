@@ -2,39 +2,136 @@
 import Base from '../layouts/BaseLayout.astro';
 import Hero from '../components/PageHero.astro';
 ---
-<Base title="Buscar – SCRIPTORIUM" description="Buscar en los contenidos de Scriptorium.">
-  <Hero title="BUSCAR" />
-  <section class="mx-auto max-w-4xl px-5 py-16" data-pagefind-ignore>
-    <p class="mb-8 text-neutral-600">Busca por título, autor, categoría, etiquetas o por cualquier palabra incluida en el contenido.</p>
-    <div id="search"></div>
+<Base title="Búsqueda avanzada – SCRIPTORIUM" description="Búsqueda avanzada en los contenidos de Scriptorium.">
+  <Hero title="BÚSQUEDA AVANZADA" />
+  <section class="mx-auto max-w-6xl px-5 py-14" data-pagefind-ignore>
+    <form id="advanced-search" role="search">
+      <label for="search-query" class="mb-2 block font-bold text-ink">Texto a buscar</label>
+      <div class="flex">
+        <input id="search-query" name="q" type="search" minlength="3" autocomplete="off" placeholder="Escribe al menos 3 caracteres…" class="min-w-0 flex-1 border border-neutral-300 px-4 py-3 text-lg outline-none focus:border-gold" />
+        <button class="bg-gold px-6 font-bold uppercase tracking-wider text-black">Buscar</button>
+      </div>
+      <p class="mt-2 text-sm text-neutral-500">La búsqueda comienza después de 3 caracteres y una breve pausa.</p>
+
+      <div class="mt-10 grid gap-8 rounded-sm bg-parchment p-6 md:grid-cols-2">
+        <fieldset>
+          <legend class="mb-4 font-serif text-xl text-ink">Dónde buscar</legend>
+          <div class="grid gap-3 sm:grid-cols-2">
+            {['Publicaciones','Artículos','Reseñas','Páginas'].map(type => <label class="flex items-center gap-2"><input type="checkbox" name="type" value={type} checked class="h-4 w-4 accent-[#d9aa24]" /> {type}</label>)}
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend class="mb-4 font-serif text-xl text-ink">En qué parte</legend>
+          <div class="grid gap-3 sm:grid-cols-2">
+            <label class="flex items-center gap-2"><input type="checkbox" name="field" value="title" checked class="h-4 w-4 accent-[#d9aa24]" /> Título</label>
+            <label class="flex items-center gap-2"><input type="checkbox" name="field" value="author" checked class="h-4 w-4 accent-[#d9aa24]" /> Autor</label>
+            <label class="flex items-center gap-2"><input type="checkbox" name="field" value="category" checked class="h-4 w-4 accent-[#d9aa24]" /> Categoría</label>
+            <label class="flex items-center gap-2"><input type="checkbox" name="field" value="tags" checked class="h-4 w-4 accent-[#d9aa24]" /> Etiquetas</label>
+            <label class="flex items-center gap-2"><input type="checkbox" name="field" value="body" checked class="h-4 w-4 accent-[#d9aa24]" /> Contenido completo</label>
+          </div>
+        </fieldset>
+      </div>
+    </form>
+
+    <div id="search-status" class="mt-10 border-b border-gold pb-3 font-bold" aria-live="polite"></div>
+    <div id="search-results" class="divide-y divide-gold/70"></div>
   </section>
 </Base>
 
-<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
-<script src="/pagefind/pagefind-ui.js" is:inline></script>
-<script is:inline>
-  window.addEventListener('DOMContentLoaded', () => {
-    const search = new PagefindUI({
-      element: '#search',
-      showImages: true,
-      showSubResults: true,
-      autofocus: true,
-      translations: {
-        placeholder: 'Buscar en Scriptorium',
-        zero_results: 'No se encontraron resultados para [SEARCH_TERM]',
-        many_results: '[COUNT] resultados para [SEARCH_TERM]',
-        one_result: 'Un resultado para [SEARCH_TERM]',
-        clear_search: 'Limpiar',
-        load_more: 'Ver más resultados',
-        search_label: 'Buscar en el sitio',
-        filters_label: 'Filtros',
-      },
-    });
-    const term = new URLSearchParams(window.location.search).get('q');
-    if (term) search.triggerSearch(term);
-  });
-</script>
+<script is:inline type="module">
+  const form = document.querySelector('#advanced-search');
+  const input = document.querySelector('#search-query');
+  const status = document.querySelector('#search-status');
+  const resultsElement = document.querySelector('#search-results');
+  const minimumLength = 3;
+  const debounceDelay = 400;
+  let debounceTimer;
+  let searchSequence = 0;
+  let pagefind;
 
-<style>
-  :global(.pagefind-ui) { --pagefind-ui-primary: #262626; --pagefind-ui-text: #444; --pagefind-ui-border: #d9aa24; --pagefind-ui-tag: #f4f0e6; --pagefind-ui-border-width: 1px; --pagefind-ui-border-radius: 0; font-family: var(--font-sans); }
-</style>
+  const normalize = (value = '') => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es').trim();
+  const escapeHtml = (value = '') => value.replace(/[&<>'"]/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[character]));
+  const checkedValues = name => [...form.querySelectorAll(`input[name="${name}"]:checked`)].map(item => item.value);
+  const matchesEveryTerm = (query, text) => {
+    const haystack = normalize(text);
+    return normalize(query).split(/\s+/).filter(Boolean).every(term => haystack.includes(term));
+  };
+
+  async function loadPagefind() {
+    if (!pagefind) {
+      pagefind = await import('/pagefind/pagefind.js');
+      await pagefind.options({ excerptLength: 24 });
+    }
+    return pagefind;
+  }
+
+  function selectedText(data, fields) {
+    const meta = data.meta || {};
+    const values = [];
+    if (fields.includes('title')) values.push(meta.title || '');
+    if (fields.includes('author')) values.push(meta.author || '');
+    if (fields.includes('category')) values.push(meta.category || '');
+    if (fields.includes('tags')) values.push(meta.tags || '', ...(data.filters?.tag || []));
+    if (fields.includes('body')) values.push(data.content || '');
+    return values.join(' ');
+  }
+
+  function renderResults(items, query) {
+    status.textContent = items.length === 1 ? `Un resultado para “${query}”` : `${items.length} resultados para “${query}”`;
+    resultsElement.innerHTML = items.map(data => {
+      const image = data.meta?.image ? `<img src="${escapeHtml(data.meta.image)}" alt="" class="h-28 w-24 shrink-0 object-contain" loading="lazy" />` : '';
+      const type = escapeHtml((data.filters?.tipo || []).join(', '));
+      return `<article class="flex gap-6 py-8">${image}<div><p class="mb-1 text-xs font-bold uppercase tracking-wider text-gold">${type}</p><h2 class="text-2xl"><a href="${escapeHtml(data.url)}" class="hover:text-gold">${escapeHtml(data.meta?.title || data.url)}</a></h2><p class="mt-3 text-neutral-600">${data.excerpt || ''}</p></div></article>`;
+    }).join('');
+  }
+
+  async function runSearch() {
+    const sequence = ++searchSequence;
+    const query = input.value.trim();
+    const types = checkedValues('type');
+    const fields = checkedValues('field');
+
+    history.replaceState(null, '', query ? `/buscar/?q=${encodeURIComponent(query)}` : '/buscar/');
+    resultsElement.innerHTML = '';
+    if (query.length < minimumLength) {
+      status.textContent = query ? `Escribe al menos ${minimumLength} caracteres.` : '';
+      return;
+    }
+    if (!types.length || !fields.length) {
+      status.textContent = 'Selecciona al menos un tipo de contenido y una parte donde buscar.';
+      return;
+    }
+
+    status.textContent = 'Buscando…';
+    try {
+      const api = await loadPagefind();
+      const response = await api.search(query, { filters: { tipo: types } });
+      const loaded = await Promise.all(response.results.map(result => result.data()));
+      if (sequence !== searchSequence) return;
+      const exact = loaded.filter(data => matchesEveryTerm(query, selectedText(data, fields)));
+      renderResults(exact, query);
+    } catch (error) {
+      console.error(error);
+      status.textContent = 'No fue posible cargar el buscador.';
+    }
+  }
+
+  const scheduleSearch = () => {
+    clearTimeout(debounceTimer);
+    const query = input.value.trim();
+    if (query.length < minimumLength) {
+      searchSequence++;
+      resultsElement.innerHTML = '';
+      status.textContent = query ? `Escribe al menos ${minimumLength} caracteres.` : '';
+      return;
+    }
+    debounceTimer = setTimeout(runSearch, debounceDelay);
+  };
+
+  form.addEventListener('submit', event => { event.preventDefault(); clearTimeout(debounceTimer); runSearch(); });
+  input.addEventListener('input', scheduleSearch);
+  form.addEventListener('change', () => { if (input.value.trim().length >= minimumLength) runSearch(); });
+
+  const initialQuery = new URLSearchParams(location.search).get('q') || '';
+  if (initialQuery) { input.value = initialQuery; scheduleSearch(); }
+</script>

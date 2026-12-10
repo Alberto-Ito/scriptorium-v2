@@ -88,11 +88,16 @@ originales descargados no se modifican.
 ## Buscador
 
 El build genera un índice estático con Pagefind. El buscador está disponible en
-`/buscar/` y no requiere servidor ni base de datos. Indexa el contenido renderizado
-dentro de `<main>`: títulos, autores, categorías, etiquetas y el cuerpo completo de
-artículos, publicaciones, reseñas y páginas informativas. El encabezado, el menú y
-el pie quedan fuera del índice. En las páginas editoriales, `categoría` y `tag`
-también se registran como filtros de Pagefind.
+`/buscar/` y no requiere servidor ni base de datos. Comienza a buscar a partir de
+3 caracteres, después de una pausa de 400 ms, y descarta las coincidencias
+aproximadas que no contengan realmente los términos escritos. La búsqueda avanzada
+permite combinar tipos de contenido —publicaciones, artículos, reseñas y páginas—
+con las partes título, autor, categoría, etiquetas y contenido completo.
+
+Pagefind indexa el contenido renderizado dentro de `<main>`. El encabezado, el menú
+y el pie quedan fuera del índice. En las páginas editoriales, `tipo`, `categoría` y
+`tag` se registran como filtros. El header incluye además un acceso directo que
+envía la consulta a la vista avanzada.
 
 ## Decisiones técnicas
 

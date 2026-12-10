@@ -1,6 +1,6 @@
 ---
 import Header from '../components/Header.astro'; import Footer from '../components/Footer.astro'; import '../styles/global.css';
-interface Props {title:string; description?:string; image?:string}
-const {title,description='Scriptorium es un boletín electrónico semestral editado por la cátedra de Historia Medieval de la Universidad Católica Argentina.',image='/assets/images/logo_scriptorium2.png'}=Astro.props;
+interface Props {title:string; description?:string; image?:string; contentType?:string}
+const {title,description='Scriptorium es un boletín electrónico semestral editado por la cátedra de Historia Medieval de la Universidad Católica Argentina.',image='/assets/images/logo_scriptorium2.png',contentType='Páginas'}=Astro.props;
 ---
-<!doctype html><html lang="es"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width"/><title>{title}</title><meta name="description" content={description}/><link rel="canonical" href={Astro.url.href}/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:image" content={new URL(image,Astro.site)}/></head><body><a class="sr-only focus:not-sr-only" href="#contenido">Saltar al contenido</a><Header/><main id="contenido" data-pagefind-body><slot/></main><Footer/></body></html>
+<!doctype html><html lang="es"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width"/><title>{title}</title><meta name="description" content={description}/><link rel="canonical" href={Astro.url.href}/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:image" content={new URL(image,Astro.site)}/></head><body><a class="sr-only focus:not-sr-only" href="#contenido">Saltar al contenido</a><Header/><main id="contenido" data-pagefind-body data-pagefind-filter={`tipo:${contentType}`}><slot/></main><Footer/></body></html>
