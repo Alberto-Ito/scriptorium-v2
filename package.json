@@ -10,7 +10,8 @@
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
     "check": "ASTRO_TELEMETRY_DISABLED=1 astro check",
     "migrate:publications": "node scripts/migrate-wordpress.ts",
-    "migrate:articles": "node scripts/migrate-wordpress.ts --articles"
+    "migrate:articles": "node scripts/migrate-wordpress.ts --articles",
+    "migrate:peliculas": "node scripts/migrate-wordpress.ts --movies"
   },
   "dependencies": {
     "@astrojs/react": "latest",

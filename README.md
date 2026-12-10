@@ -95,6 +95,21 @@ npm run migrate:articles -- --all --force                # regenerar todos
 - No incluye las entradas que están solo en las subcategorías (reseñas de libros,
   reseñas de películas y entrevistas).
 
+### Reseñas de películas y series
+
+Convierte las 32 entradas de la categoría original `Reseñas de Películas` y las
+guarda en `src/content/peliculas`. Conserva el cuerpo completo, metadatos, notas al
+pie, tags e imagen destacada, y mantiene los medios como URLs de `wp-content/uploads`.
+
+```bash
+npm run migrate:peliculas -- --stdout the-kings-letters  # revisar una entrada
+npm run migrate:peliculas -- the-kings-letters           # convertir una entrada
+npm run migrate:peliculas -- --all                        # convertir las que falten
+npm run migrate:peliculas -- --all --force                # regenerar todas
+```
+
+Sin `--force`, el comando no sobrescribe archivos Markdown existentes.
+
 ## Buscador
 
 El build genera un índice estático con Pagefind. El buscador está disponible en

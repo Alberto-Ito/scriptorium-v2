@@ -28,7 +28,10 @@ const defaultOutput = resolve(projectRoot, 'src/content/publicaciones');
 const siteOrigin = 'https://scriptorium.com.ar';
 const fallbackImage = `${siteOrigin}/wp-content/uploads/2016/10/musicos_medievales.png`;
 const articlesOutput = resolve(projectRoot, 'src/content/articulos');
+const moviesOutput = resolve(projectRoot, 'src/content/peliculas');
 const ARTICLES_CATEGORY = 10;
+const MOVIES_CATEGORY = 44;
+const ARTICLE_SUBCATEGORIES = [6, 9, MOVIES_CATEGORY];
 
 // Archivos creados antes de la migración: se conserva su nombre (y por lo tanto su URL).
 const existingArticleFiles: Record<string, string> = {
@@ -70,6 +73,8 @@ if ((slugs.length === 0 && !flags.has('--all')) || flags.has('--help')) {
   console.log(`Uso:
   npm run migrate:articles -- <slug de WordPress> [...]
   npm run migrate:articles -- --all [--force]
+  npm run migrate:peliculas -- <slug de WordPress> [...]
+  npm run migrate:peliculas -- --all [--force]
   npm run migrate:publications -- scriptorium43
   npm run migrate:publications -- scriptorium43 scriptorium42
   npm run migrate:publications -- --stdout scriptorium43
@@ -79,6 +84,7 @@ if ((slugs.length === 0 && !flags.has('--all')) || flags.has('--help')) {
 Opciones:
   --all      convierte todas las entradas de la categoría elegida
   --articles convierte artículos en lugar de publicaciones
+  --movies   convierte reseñas de películas y series
   --force    sobrescribe Markdown existentes
   --stdout   imprime el resultado y no escribe archivos
   --help     muestra esta ayuda`);
@@ -279,6 +285,11 @@ type ArticleContext = {
   files: Map<string, string>;
   thumbnails: Map<number, Thumbnail>;
 };
+type EditorialTarget = {
+  output: string;
+  category: string;
+  basePath: string;
+};
 
 const articleTurndown = new TurndownService({
   bulletListMarker: '-',
@@ -338,7 +349,7 @@ async function readIfExists(path: string): Promise<Buffer | undefined> {
   }
 }
 
-async function articleBody(post: WordPressPost, context: ArticleContext): Promise<{ body: string; firstImage?: string }> {
+async function articleBody(post: WordPressPost, context: ArticleContext, basePath: string): Promise<{ body: string; firstImage?: string }> {
   let html = post.content.rendered
     // Un enlace a la versión ampliada de la imagen no aporta: se conserva solo la imagen.
     .replace(/<a\b[^>]*href=["'][^"']*\/wp-content\/uploads\/[^"']*\.(?:jpe?g|png|gif|webp)["'][^>]*>(\s*<img\b[^>]*>\s*)<\/a>/gi, '$1')
@@ -354,7 +365,7 @@ async function articleBody(post: WordPressPost, context: ArticleContext): Promis
 
   html = html.replace(/href="https?:\/\/(?:www\.)?scriptorium\.com\.ar\/([a-z0-9%_-]+)\/?"/gi, (match, slug) => {
     const file = context.files.get(slug);
-    return file ? `href="/articulos/${file}/"` : match;
+    return file ? `href="${basePath}${file}/"` : match;
   });
 
   return { body: articleTurndown.turndown(html).replace(/ /g, ' ').replace(/[ \t]+$/gm, '').replace(/\n{3,}/g, '\n\n').trim(), firstImage };
@@ -378,13 +389,16 @@ async function listingThumbnails(directory: string, thumbnails: Map<number, Thum
   }
 }
 
-async function articleContext(): Promise<ArticleContext> {
+async function articleContext(categoryId: number, existingFiles: Record<string, string> = {}): Promise<ArticleContext> {
   const directory = join(defaultMirror, 'wp-json/wp/v2/posts');
   const posts: WordPressPost[] = [];
   for (const filename of await readdir(directory)) {
     try {
       const post = JSON.parse(await readFile(join(directory, filename), 'utf8')) as WordPressPost;
-      if (post.categories?.includes(ARTICLES_CATEGORY)) posts.push(post);
+      const isRequestedCategory = post.categories?.includes(categoryId);
+      const isArticleSubcategory = categoryId === ARTICLES_CATEGORY
+        && post.categories.some((category) => ARTICLE_SUBCATEGORIES.includes(category));
+      if (isRequestedCategory && !isArticleSubcategory) posts.push(post);
     } catch {
       // El mirror también contiene respuestas auxiliares que no son entradas.
     }
@@ -393,19 +407,19 @@ async function articleContext(): Promise<ArticleContext> {
 
   const files = new Map(posts.map((post) => [
     post.slug,
-    existingArticleFiles[post.slug] ?? decodeURIComponent(post.slug).replace(/[^a-z0-9]+/gi, '-').toLowerCase(),
+    existingFiles[post.slug] ?? decodeURIComponent(post.slug).replace(/[^a-z0-9]+/gi, '-').toLowerCase(),
   ]));
   const thumbnails = new Map<number, Thumbnail>();
   await listingThumbnails(join(defaultMirror, 'category'), thumbnails);
   return { posts, files, thumbnails };
 }
 
-async function convertArticle(slug: string, context: ArticleContext): Promise<void> {
+async function convertArticle(slug: string, context: ArticleContext, target: EditorialTarget): Promise<void> {
   const post = context.posts.find((item) => item.slug === slug || context.files.get(item.slug) === slug);
   if (!post) throw new Error(`No hay un artículo con el slug ${slug}`);
 
   const outputName = `${context.files.get(post.slug)}.md`;
-  const outputPath = join(articlesOutput, outputName);
+  const outputPath = join(target.output, outputName);
   const current = (await readIfExists(outputPath))?.toString('utf8');
   if (current && !flags.has('--force') && !flags.has('--stdout')) {
     console.warn(`Omitido: ${outputName} ya existe. Usa --force para reemplazarlo.`);
@@ -417,7 +431,7 @@ async function convertArticle(slug: string, context: ArticleContext): Promise<vo
   const title = plainText(post.title.rendered);
   const description = truncate(plainText(post.excerpt.rendered), 200);
   const tags = await taxonomyNames(post.tags, 'tags');
-  const { body, firstImage } = await articleBody(post, context);
+  const { body, firstImage } = await articleBody(post, context, target.basePath);
   const featuredThumbnail = context.thumbnails.get(post.id);
   const keptImage = kept('image')?.replace(/^"|"$/g, '');
   const image = featuredThumbnail
@@ -435,7 +449,7 @@ async function convertArticle(slug: string, context: ArticleContext): Promise<vo
     `date: ${yamlString(post.date)}`,
     `year: ${post.date.slice(0, 4)}`,
     `order: ${kept('order') ?? 0}`,
-    'category: "Artículos"',
+    `category: ${yamlString(target.category)}`,
     author ? `author: ${author}` : undefined,
     `sourceUrl: ${yamlString(post.link)}`,
     tags.length ? `tags: ${JSON.stringify(tags)}` : undefined,
@@ -450,17 +464,24 @@ async function convertArticle(slug: string, context: ArticleContext): Promise<vo
     console.log(markdown);
     return;
   }
-  await mkdir(articlesOutput, { recursive: true });
+  await mkdir(target.output, { recursive: true });
   await writeFile(outputPath, markdown, 'utf8');
   console.log(`Creado: ${outputPath}`);
 }
 
-const context = flags.has('--articles') ? await articleContext() : undefined;
+const target: EditorialTarget | undefined = flags.has('--movies')
+  ? { output: moviesOutput, category: 'Reseñas de Películas', basePath: '/' }
+  : flags.has('--articles')
+    ? { output: articlesOutput, category: 'Artículos', basePath: '/articulos/' }
+    : undefined;
+const context = target
+  ? await articleContext(flags.has('--movies') ? MOVIES_CATEGORY : ARTICLES_CATEGORY, flags.has('--articles') ? existingArticleFiles : {})
+  : undefined;
 if (flags.has('--all')) slugs = context ? context.posts.map((post) => post.slug) : await publicationSlugs();
 
 for (const slug of slugs) {
   try {
-    await (context ? convertArticle(slug, context) : convert(slug));
+    await (context && target ? convertArticle(slug, context, target) : convert(slug));
   } catch (error) {
     console.error(`Error al convertir ${slug}: ${String(error)}`);
     process.exitCode = 1;
