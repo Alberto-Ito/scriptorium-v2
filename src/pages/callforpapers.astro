@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/BaseLayout.astro';
 import Hero from '../components/PageHero.astro';
+import LanguageTabs from '../components/LanguageTabs';
 ---
 <Base title="Call for papers – SCRIPTORIUM" description="Call for papers ¡Participá en el siguiente número! SCRIPTORIUM es una publicación semestral destinada a la difusión de las múltiples manifestaciones del período medieval, desde diversas perspectivas de observación.">
  <Hero title="Call for papers"/>
@@ -51,6 +52,8 @@ import Hero from '../components/PageHero.astro';
     <p>Ni la Universidad ni <em>Scriptorium</em> se hacen responsables por el contenido de los artículos publicados.</p>
     <p>Los autores son los únicos responsables frente a terceros por reclamos derivados de las obras publicadas.</p>
    </div>
+
+   <LanguageTabs client:load />
 
    <img src="/assets/images/musicos_medievales-mytl82wjld8vl1x3fdwlnb4tb8m0l1w28crrqo1534.png" alt="musicos_medievales" class="mx-auto mt-12"/>
   </div>
