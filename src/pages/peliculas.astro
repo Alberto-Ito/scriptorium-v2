@@ -1,46 +1,16 @@
 ---
+import {getCollection} from 'astro:content';
 import Base from '../layouts/BaseLayout.astro';
 import Hero from '../components/PageHero.astro';
+import CardGrid from '../components/CardGrid.astro';
+import {byDate, toCard} from '../lib/content';
 
-const reviews = [
-  {
-    title: 'The King’s Letters',
-    href: 'https://scriptorium.com.ar/the-kings-letters/',
-    image: 'https://scriptorium.com.ar/wp-content/uploads/2026/01/img109.jpg',
-  },
-  {
-    title: 'El saber como viaje: Reseña histórico-crítica de “El Médico” (2013).',
-    href: 'https://scriptorium.com.ar/el-saber-como-viaje-resena-historico-critica-de-el-medico-2013/',
-    image: 'https://scriptorium.com.ar/wp-content/uploads/2025/12/21058197_20131115130548712.jpg',
-  },
-  {
-    title: 'Over the Garden Wall (reseña)',
-    href: 'https://scriptorium.com.ar/over-the-garden-wall-resena/',
-    image: 'https://scriptorium.com.ar/wp-content/uploads/2025/11/p11139718_b_v9_ab.jpeg',
-  },
-  {
-    title: 'The Last Kingdom: Seven Kings Must Die (reseña)',
-    href: 'https://scriptorium.com.ar/the-last-kingdom-seven-kings-must-die-resena/',
-    image: 'https://scriptorium.com.ar/wp-content/uploads/2023/10/thumbnail_01-Seven-Kings-Must-Die-Poster.jpg',
-  },
-];
+const reviews = byDate(await getCollection('peliculas')).map(toCard);
 ---
 
-<Base title="Reseñas de series y películas – SCRIPTORIUM">
+<Base title="Reseñas de series y películas – SCRIPTORIUM" contentType="Reseñas">
   <Hero title="Reseñas de series y películas" />
   <section class="mx-auto max-w-6xl px-5 py-16">
-    <div class="grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-      {reviews.map((review) => (
-        <article class="group">
-          <a href={review.href}>
-            <div class="aspect-[16/9] overflow-hidden bg-neutral-200">
-              <img src={review.image} alt="" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-            </div>
-            <p class="mt-4 text-xs uppercase tracking-wider text-gold">Reseñas de Películas</p>
-            <h2 class="mt-1 text-xl leading-snug group-hover:text-gold">{review.title}</h2>
-          </a>
-        </article>
-      ))}
-    </div>
+    <CardGrid items={reviews} />
   </section>
 </Base>

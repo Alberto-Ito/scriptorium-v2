@@ -1,0 +1,38 @@
+---
+title: "Knightfall: un comentario historiográfico de la orden templaria"
+description: "Knightfall[1] es una serie de televisión de ficción histórica ambientada en la historia de los Caballeros Templarios durante la época de Felipe IV de Francia (1268‑1314) y Juana de Francia y de…"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/knightfall-poster-900x506.jpg"
+imageAlt: "Afiche promocional (2017)"
+date: "2018-10-28T01:10:18"
+year: 2018
+order: 0
+category: "Reseñas de Películas"
+sourceUrl: "https://scriptorium.com.ar/knightfall-un-comentario-historiografico-de-la-orden-templaria/"
+tags: ["2016","francia","n16","universidad nacional de educacion a distancia"]
+---
+
+Knightfall<a id="_ftnref1" href="#_ftn1">[1]</a> es una serie de televisión de ficción histórica ambientada en la historia de los Caballeros Templarios durante la época de Felipe IV de Francia (1268‑1314) y Juana de Francia y de Navarra (1271‑1305)<a id="_ftnref2" href="#_ftn2">[2]</a>. Además, la teleserie se acaba de editar en un formato de diez episodios como han afirmado las fuentes cercanas a la productora de J. Renner. Pese a ello, su estreno está previsto para el próximo 6 de diciembre del 2017<a id="_ftnref3" href="#_ftn3">[3]</a> en History Channel y un día después, se estrenará, en nuestro país, de la mano de HBO España.
+
+La teleserie de temática medieval relata la persecución, la quema en la hoguera de algunos miembros y la desaparición de la Orden de los Caballeros Templarios<a id="_ftnref4" href="#_ftn4">[4]</a>; una importante organización de cristianos devotos creados ex novo, por el pontífice Clemente V, quien ratifica la bula al monarca
+
+de la dinastía de los Capetos, Felipe IV, el 13 de octubre de 1307. Una de las misiones   de los Caballeros Templarios, fue la de proteger a los viajeros europeos y a los devotos que visitaban Tierra Santa. Además, los Templarios, como complemento a estos trabajos, llevaban a cabo destacadas operaciones militares como evitar a los saqueadores e los caminos, eliminar a los enemigos que disturbasen el paso a los viajeros cristianos o la realización de distinguidas prácticas rituales. En suma, se trata de una orden medieval rica, poderosa<a id="_ftnref5" href="#_ftn5">[5]</a> y misteriosa que ha fascinado a los historiadores y al público en general, durante siglos ya que han realizado un importante trabajo en defensa del Cristianismo.
+
+La teleserie se centra en un líder templario llamado Sir Landry. Este es un ficticio y valiente guerrero que, tras desanimarse por los fracasos de los templarios en Tierra Santa, inicia una intensa búsqueda del Santo Grial. Entre sus intérpretes más relevantes de la serie, se puede resaltar a un gran elenco de actores y actrices como: Cullen como Sir Landry, líder de los Caballeros Templarios y un veterano de las Cruzadas que está obsesionado con encontrar el Santo Grial. Asimismo, S. Hezeldine, interpreta a Godfrey (Godofredo de Saint‑Omer)<a id="_ftnref6" href="#_ftn6">[6]</a>, Maestro de los Templarios así como  el mentor de  Sir. Landry. Otro actor es S. Merrells, que interpreta a Tancrede, un veterano templario leal a la Orden del Temple. También, P. Deleney es Gawain<a id="_ftnref7" href="#_ftn7">[7]</a>, el mejor espadachín templario, pero tras sufrir una lesión, en la pierna, abandona el campo de batalla. Asimismo, Felipe IV de Francia, apodado El Rey de Hierro, es interpretado por Ed Stoppard quien ejerce sus buenas labores ejecutivas como sanear las finanzas reales o realizar una destacada política exterior, expansionándose hacia el Este del río Saona.
+
+También, O. Ross, interpreta a la esposa consorte, la reina Juana de Navarra que es considerada una extraordinaria diplomática. En la teleserie también actúa, J. Ovaden como G. de Nogaret<a id="_ftnref8" href="#_ftn8">[8]</a>, el Consejero Real de Felipe IV de Francia. La actriz, S. Bartlett, interpreta a la hija del rey Felipe IV de Francia y la reina
+
+![](https://scriptorium.com.ar/wp-content/uploads/2018/10/knightfall-poster-214x300.jpg)
+
+*<sup>Afiche promocional (2017)</sup>*
+
+Juana, Isabella<a href="#_ftn9" name="_ftnref9">[9]</a>, cuyo inminente matrimonio con Eduardo II de Inglaterra, promete una fuerte alianza política para Francia. También, B. Schofield interpreta a Parsifal, un plebeyo que se une a los Caballeros Templarios; J.  Carter que es el pontífice Bonifacio VIII, quien tendrá un conflicto con el monarca Felipe IV y, por último, S. Boussnina, Adelina, una ladrona que los Templarios rescataron y protegieron cuando era una niña. Entre los escenarios más destacados del rodaje de la serie, se constatan algunos como la costa sur del Adriático (Croacia), las murallas de la ciudad de Dubrovnik, la Fortaleza de San Lorenzo y la Bahía de Pile, como lugar del asedio de Acre (Reino de Jerusalén). Asimismo, se han grabado algunas escenas en Praga, en los exteriores de París y, por último, en las calles del casco antiguo de Švihov, emulando así el contexto medieval.
+
+En lo que respecta a la vestimenta y al armamento, hay una contextualización ya que pertenece a los siglos XII y XIII, debido a que se ha destinado una gran partida pecuniaria. Esto, no es un asunto baladí ya que, en numerosas ocasiones, se observa una falta de rigor histórico<a href="#_ftn10" name="_ftnref10">[10]</a> que es factible comprobarlo en las teleseries, pese a ser producidas por canales históricos, debido al problema de limitación de actuación del asesor histórico<a href="#_ftn11" name="_ftnref11">[11]</a>. En resumen, se interpreta una historia novelada y ficticia de los Caballeros Templarios, con algunos  personajes  históricos,  que  hace  referencia   a la búsqueda del Santo Grial, las actividades de protección de los  peregrinos  en  Tierra  Santa  hasta  los  oscuros  acontecimientos  que motivaron su desaparición  desde  el  13  de  febrero  de  1307<a href="#_ftn12" name="_ftnref12">[12]</a> hasta la fecha definitiva, tras la sanción del decreto papal, el 22 de Marzo de 1312<a href="#_ftn13" name="_ftnref13">[13]</a>.—
+
+Fernando Gil González (Esp)
+Universidad Nacional de Educación a Distancia
+[fernando\_gilgonzalez@hotmail.es](mailto:fernando_gilgonzalez@hotmail.es)
+
+```
+[1] http://www.history.ca/knightfall[2] Bériou, N. (Dir.), “Process de Templeirs dans Prier et combattre. Dictionnaire.[3] Nota de los editores: el artículo fue escrito antes del estreno de la serie y enviado para su publicación en el presente número.[4] Palomo Ciruelos, D. “Los templarios”, Crónicas: revista cultura de carácter tri‑ mestral de la Puebla de Montalbán, nº 15, (2010), pp. 18‑19.[5] Corral Lafuente, J.L y Orea, A., “La riqueza del Temple: los bienes de la orden”,Historia y vida, nº 576, (2016), pp. 26‑35.[6] Da Silva, A.,“Gondomar, o templario portocalense”, História Revista, v. 10, nº 1 (2004), p. 68.[7] Sinclar, A., El pergamino perdido de los templarios, Edaf SA, Madrid, 2006, p. 70.[8] Nadiras, S., Guillaume de Nogaret et la pratique do pouveir, París, 2003.[9] García Arancón, Mª R. Carlos II de Navarra, Revista Marqués de Viana, Año 48, nº 182, (1987), p. 570[10] Sinclar, A., El pergamino perdido de los templarios, Edaf SA, Madrid, 2006, p. 70.[11] El temple y las armas en la Fábrica de Armas. Exposición de réplicas y documentación de la Orden del Temple,  3‑16 de diciembre 2016. Biblioteca de Fábrica  de Armas de Toledo. http://biblioteca.uclm.es/Archivos/Exposicion_Temple.pdf[12] Gil González, F., “Ancient Rome: The rise and fall of an Empire. Un comentario historiográfíco del Imperio Romano a través de  los  medios  audiovisuales”,  Scriptorium, Año V, Vol. 8, (2015), p. 8.[13] Corral, J.L. Breve Historia del Temple, Ensayo Edhasa, Barcelona, 2006, p.77. Bula Clemente V. “Vox clamantis, 22 Marzo 1312”.
+```

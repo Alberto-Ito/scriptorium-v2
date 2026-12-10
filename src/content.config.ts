@@ -25,4 +25,5 @@ export const collections = {
   articulos: defineCollection({loader: glob({pattern:'**/*.md', base:'./src/content/articulos'}), schema: editorialSchema}),
   publicaciones: defineCollection({loader: glob({pattern:'**/*.md', base:'./src/content/publicaciones'}), schema: editorialSchema}),
   resenas: defineCollection({loader: glob({pattern:'**/*.md', base:'./src/content/resenas'}), schema: editorialSchema}),
+  peliculas: defineCollection({loader: glob({pattern:'**/*.md', base:'./src/content/peliculas'}), schema: editorialSchema}),
 };

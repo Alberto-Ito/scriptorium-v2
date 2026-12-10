@@ -47,7 +47,8 @@ El build de producción se genera en `dist/`.
 | `/category/articulos/` y `/category/articulos/page/28/` | Archivo de artículos |
 | `/articulos/[slug]/` | Artículo |
 | `/libros/` y `/libros/[slug]/` | Reseñas de libros |
-| `/peliculas/` | Reseñas de series y películas (enlaza al WordPress) |
+| `/peliculas/` | Archivo de reseñas de series y películas |
+| `/<slug>/` | Reseña audiovisual individual con su URL heredada de WordPress |
 | `/callforpapers/` | Página editorial |
 | `/contacto/` | Enlaces a correo, WhatsApp, Instagram y Facebook |
 | `/la-edad-media-seleccion-de-cronologias/` | Artículo individual (ruta heredada) |
@@ -137,8 +138,6 @@ envía la consulta a la vista avanzada.
 - Las imágenes y los PDF dependen de `scriptorium.com.ar/wp-content/uploads/`. Si
   este sitio reemplaza al WordPress, **hay que conservar esa carpeta en el servidor**.
   Se ven rotos en desarrollo o previews si el sitio actual no responde.
-- Las reseñas de `/peliculas/` enlazan a entradas del WordPress y se romperán al
-  reemplazarlo.
 - `/category/articulos/` muestra todos los artículos en una sola página; el enlace
   a la página 28 es un resabio de la paginación original.
 - El campo `author` no se completa al migrar: la firma queda dentro del texto.
