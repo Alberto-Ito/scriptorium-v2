@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n13 – 2017"
 description: "Link de descarga / lectura: SCRIPTORIUM-n13-2017 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n13-2017 En este número: Palabras iniciales por Cecilia Bahr CÁTEDRA UNIVERSIDAD NACIONAL DE LA PAMPA Un aula abierta para la recreación imaginaria de la Edad Media por Lidia Raquel Miranda Las instituciones de clérigos guerreros: su representación en Iacobus y su proyección al mundo actualna mujer en la guerra por \\[…\\]"
-image: "/assets/images/musicos_medievales.png"
+image: "/assets/images/scriptorium_013.jpg"
 imageAlt: "Portada de Scriptorium n13 – 2017"
 date: "2017-10-29T20:54:15"
 year: 2017

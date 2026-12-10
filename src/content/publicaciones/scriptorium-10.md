@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n10 – 2016"
 description: "Link de descarga / lectura: SCRIPTORIUM-n10-2016 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n10-2016 En este número: Palabras iniciales por Cecilia Bahr y Mariana Zapatero La tecnología al servicio de la guerra: Los primeros pasos de las armas de fuego en Inglaterra, 1327–1346 por José Francisco Vera Pizaña Reseña de película: La armada Brancaleone por Franco D’Acunto y Cecilia Bahr Ibn Hazm \\[…\\]"
-image: "/assets/images/musicos_medievales.png"
+image: "/assets/images/scriptorium_010.jpg"
 imageAlt: "Portada de Scriptorium n10 – 2016"
 date: "2016-12-18T23:19:18"
 year: 2016

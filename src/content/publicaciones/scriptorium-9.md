@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n9 – 2016"
 description: "Link de descarga / lectura: SCRIPTORIUM-n9-2016 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n9-2016"
-image: "/assets/images/musicos_medievales.png"
+image: "/assets/images/scriptorium_009.jpg"
 imageAlt: "Portada de Scriptorium n9 – 2016"
 date: "2016-10-25T02:39:53"
 year: 2016

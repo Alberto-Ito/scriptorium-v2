@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n19 – 2019"
 description: "Link de descarga / lectura: http://bit.ly/scriptorium19 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n19-2019 En este número: Palabras iniciales CÁTEDRA UNIVERSIDAD CATÓLICA ARGENTINA / Historia Medieval La Historia Medieval como oportunidad de formación académica por Mariana Zapatero Historia Medieval: una mirada desde antes al despues de la graduación por Franco D’Acunto CÁTEDRA UNIVERSIDAD NACIONAL DE MAR DEL PLATA / \\[…\\]"
-image: "/assets/images/musicos_medievales.png"
+image: "/assets/images/scriptorium_019.jpg"
 imageAlt: "Portada de Scriptorium n19 – 2019"
 date: "2019-06-19T21:57:25"
 year: 2019

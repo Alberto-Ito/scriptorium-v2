@@ -14,6 +14,7 @@ type WordPressPost = {
   content: WordPressText;
   categories: number[];
   tags: number[];
+  featured_media: number;
 };
 
 type FlipbookData = {
@@ -26,6 +27,25 @@ const defaultMirror = resolve(projectRoot, '../original/site-mirror/scriptorium.
 const defaultOutput = resolve(projectRoot, 'src/content/publicaciones');
 const imageOutput = resolve(projectRoot, 'public/assets/images');
 const pdfOutput = resolve(projectRoot, 'public/assets/pdfs');
+
+// El mirror no contiene los endpoints /wp/v2/media de estas entradas antiguas.
+// La relación se conserva por el ID featured_media original de WordPress.
+const legacyFeaturedMedia: Record<number, string> = {
+  275: '/wp-content/uploads/2016/10/scriptorium_009.jpg',
+  274: '/wp-content/uploads/2016/12/scriptorium_010.jpg',
+  269: '/wp-content/uploads/2017/05/scriptorium_011.jpg',
+  266: '/wp-content/uploads/2017/07/scriptorium_012.jpg',
+  264: '/wp-content/uploads/2017/10/scriptorium_013.jpg',
+  204: '/wp-content/uploads/2017/12/scriptorium_14.jpg',
+  335: '/wp-content/uploads/2018/07/scriptorium_015.jpg',
+  370: '/wp-content/uploads/2018/09/scriptorium_016.jpg',
+  556: '/wp-content/uploads/2018/12/tapa_n17.jpg',
+  555: '/wp-content/uploads/2018/12/tapa_n18.jpg',
+  659: '/wp-content/uploads/2019/06/scriptorium_019.jpg',
+  789: '/wp-content/uploads/2019/09/scriptorium_020.jpg',
+  1375: '/wp-content/uploads/2019/11/scriptorium_021.jpg',
+  1999: '/wp-content/uploads/2020/09/scriptorium_023-scaled.jpg',
+};
 
 const args = process.argv.slice(2);
 const flags = new Set(args.filter((arg) => arg.startsWith('--')));
@@ -81,6 +101,12 @@ function findPostId(html: string, slug: string): number {
 
 function findFirstImage(html: string): string | undefined {
   return html.match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i)?.[1];
+}
+
+function featuredImage(post: WordPressPost): string | undefined {
+  const legacyPath = legacyFeaturedMedia[post.featured_media];
+  if (legacyPath) return new URL(legacyPath, 'https://scriptorium.com.ar').href;
+  return findFirstImage(post.content.rendered);
 }
 
 function publicationNumber(title: string): number | undefined {
@@ -215,7 +241,7 @@ async function convert(slug: string): Promise<void> {
   const categoryNames = await taxonomyNames(post.categories, 'categories');
   const tags = await taxonomyNames(post.tags, 'tags');
   const category = categoryNames.find((name) => name !== 'Publicaciones') ?? 'Publicaciones';
-  const image = await localImage(findFirstImage(post.content.rendered));
+  const image = await localImage(featuredImage(post));
   const flipbook = decodeFlipbook(post.content.rendered) || decodeFlipbook(pageHtml);
   const pdfUrl = await localPdf(flipbook.guid);
   const outputName = number ? `scriptorium-${number}.md` : `${post.slug}.md`;

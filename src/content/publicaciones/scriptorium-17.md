@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n17 – 2018"
 description: "Link de descarga / lectura: https://goo.gl/JKGV4z Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n17-2018 En este número: Palabras iniciales CÁTEDRA UNIVERSIDAD DE MONTEVIDEO Curso sobre Historia Medieval Una experiencia medieval por Mariana Zapatero La Ciudad de las Damas de Christine de Pizán a través de una mirada histórica por Yessy Belén Zufiría El poema del Waltharius por José Antonio Saravia \\[…\\]"
-image: "/assets/images/musicos_medievales.png"
+image: "/assets/images/tapa_n17.jpg"
 imageAlt: "Portada de Scriptorium n17 – 2018"
 date: "2018-12-25T18:17:38"
 year: 2018

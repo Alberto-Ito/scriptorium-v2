@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n23 – 2020"
 description: "Link de descarga / lectura: http://bit.ly/scriptorium23 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n23-2020 En este número: Palabras iniciales UNIVERSIDAD CATÓLICA ARGENTINA Presentación por Mariana Zapatero Crónicas de Federico Barbarroja: descubriendo una fuente documental por Tomás Papez Leonor de Aquitania: una visionaria en lapolítica medieval por Julieta Molinero UNIVERSIDAD NACIONAL DE LA PLATA Presentación por Gerardo Rodríguez, Gisela \\[…\\]"
-image: "/assets/images/musicos_medievales.png"
+image: "/assets/images/scriptorium_023-scaled.jpg"
 imageAlt: "Portada de Scriptorium n23 – 2020"
 date: "2020-09-29T03:43:20"
 year: 2020
