@@ -29,7 +29,9 @@ const siteOrigin = 'https://scriptorium.com.ar';
 const fallbackImage = `${siteOrigin}/wp-content/uploads/2016/10/musicos_medievales.png`;
 const articlesOutput = resolve(projectRoot, 'src/content/articulos');
 const moviesOutput = resolve(projectRoot, 'src/content/peliculas');
+const booksOutput = resolve(projectRoot, 'src/content/resenas');
 const ARTICLES_CATEGORY = 10;
+const BOOKS_CATEGORY = 9;
 const MOVIES_CATEGORY = 44;
 const ARTICLE_SUBCATEGORIES = [6, 9, MOVIES_CATEGORY];
 
@@ -44,6 +46,17 @@ const existingArticleFiles: Record<string, string> = {
   'mujeres-silenciadas-de-la-edad-media-trotula-de-salerno-y-las-mulieres-salernitanae': 'mujeres-silenciadas',
   'necromancia-el-deseo-de-la-comunicacion-con-los-muertos-durante-la-plena-edad-media': 'necromancia',
   'si-no-puedo-guardar-una-dama-dificilmente-podria-llevar-la-corona-la-construccion-de-las-femeninidades-y-masculinidades-en-el-roman-de-flamenca-a-traves-del-matrimonio': 'roman-de-flamenca',
+};
+
+// Reseñas creadas antes de la migración: se conserva su nombre y su URL pública.
+const existingBookFiles: Record<string, string> = {
+  'entre-el-cielo-y-la-tierra-el-papel-de-los-eclesiasticos-en-los-circulos-de-poder-en-los-reinos-ibericos-1369-1504': 'entre-el-cielo-y-la-tierra',
+  'espejo-sin-heroes-personajes-marginales-en-la-literatura-medieval': 'espejo-sin-heroes',
+  'heroes-medievales-en-espejo-personajes-historicos-y-literarios-de-la-edad-media': 'heroes-medievales-en-espejo',
+  'la-ciudad-y-la-fiesta-cultura-de-la-representacion-en-la-sociedad-medieval-siglos-xiii-xv': 'la-ciudad-y-la-fiesta',
+  'los-intelectuales-en-la-edad-media-de-jacques-le-goff': 'los-intelectuales-en-la-edad-media',
+  'los-reyes-taumaturgos-de-marc-bloch': 'los-reyes-taumaturgos',
+  'medicina-antigua-de-homero-a-la-peste-negra': 'medicina-antigua',
 };
 
 // El mirror no contiene los endpoints /wp/v2/media de estas entradas antiguas.
@@ -73,6 +86,8 @@ if ((slugs.length === 0 && !flags.has('--all')) || flags.has('--help')) {
   console.log(`Uso:
   npm run migrate:articles -- <slug de WordPress> [...]
   npm run migrate:articles -- --all [--force]
+  npm run migrate:books -- <slug de WordPress> [...]
+  npm run migrate:books -- --all [--force]
   npm run migrate:peliculas -- <slug de WordPress> [...]
   npm run migrate:peliculas -- --all [--force]
   npm run migrate:publications -- scriptorium43
@@ -84,6 +99,7 @@ if ((slugs.length === 0 && !flags.has('--all')) || flags.has('--help')) {
 Opciones:
   --all      convierte todas las entradas de la categoría elegida
   --articles convierte artículos en lugar de publicaciones
+  --books    convierte reseñas de libros
   --movies   convierte reseñas de películas y series
   --force    sobrescribe Markdown existentes
   --stdout   imprime el resultado y no escribe archivos
@@ -471,11 +487,16 @@ async function convertArticle(slug: string, context: ArticleContext, target: Edi
 
 const target: EditorialTarget | undefined = flags.has('--movies')
   ? { output: moviesOutput, category: 'Reseñas de Películas', basePath: '/' }
+  : flags.has('--books')
+    ? { output: booksOutput, category: 'Reseñas de Libros', basePath: '/libros/' }
   : flags.has('--articles')
     ? { output: articlesOutput, category: 'Artículos', basePath: '/articulos/' }
     : undefined;
 const context = target
-  ? await articleContext(flags.has('--movies') ? MOVIES_CATEGORY : ARTICLES_CATEGORY, flags.has('--articles') ? existingArticleFiles : {})
+  ? await articleContext(
+    flags.has('--movies') ? MOVIES_CATEGORY : flags.has('--books') ? BOOKS_CATEGORY : ARTICLES_CATEGORY,
+    flags.has('--articles') ? existingArticleFiles : flags.has('--books') ? existingBookFiles : {},
+  )
   : undefined;
 if (flags.has('--all')) slugs = context ? context.posts.map((post) => post.slug) : await publicationSlugs();
 

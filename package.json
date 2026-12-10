@@ -11,6 +11,7 @@
     "check": "ASTRO_TELEMETRY_DISABLED=1 astro check",
     "migrate:publications": "node scripts/migrate-wordpress.ts",
     "migrate:articles": "node scripts/migrate-wordpress.ts --articles",
+    "migrate:books": "node scripts/migrate-wordpress.ts --books",
     "migrate:peliculas": "node scripts/migrate-wordpress.ts --movies"
   },
   "dependencies": {

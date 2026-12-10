@@ -4,4 +4,4 @@ import Base from '../layouts/BaseLayout.astro'; import Hero from '../components/
 import {byDate,toCard} from '../lib/content';
 const reviews=byDate(await getCollection('resenas')).map(toCard);
 ---
-<Base title="Reseñas de libros – SCRIPTORIUM"><Hero title="Reseñas de libros"/><section class="mx-auto max-w-6xl px-5 py-16"><CardGrid items={reviews}/></section></Base>
+<Base title="Reseñas de libros – SCRIPTORIUM"><Hero title="Reseñas de libros"/><section class="mx-auto max-w-6xl px-5 py-16"><CardGrid items={reviews} imageFit="contain"/></section></Base>

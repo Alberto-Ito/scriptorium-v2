@@ -1,8 +1,8 @@
 ---
 import type {Card} from '../data/content';
-const {items}=Astro.props as {items:Card[]};
+const {items,imageFit='cover'}=Astro.props as {items:Card[];imageFit?:'cover'|'contain'};
 const fallback=(category?:string)=>category==='Artículos'?'/category/articulos/':category==='Reseñas de Libros'?'/libros/':'/publicaciones/';
 ---
 <div class="grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
- {items.map(item=><article class="group"><a href={item.href??fallback(item.category)}><div class="aspect-[16/9] overflow-hidden bg-neutral-200"><img src={item.image} alt="" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105"/></div><p class="mt-4 text-xs uppercase tracking-wider text-gold">{item.category}</p><h2 class="mt-1 text-xl leading-snug group-hover:text-gold">{item.title}</h2>{item.excerpt&&<p class="mt-2 text-sm text-neutral-600">{item.excerpt}</p>}</a></article>)}
+ {items.map(item=><article class="group"><a href={item.href??fallback(item.category)}><div class="aspect-[16/9] overflow-hidden bg-neutral-100"><img src={item.image} alt="" loading="lazy" class:list={['h-full w-full transition duration-500',imageFit==='contain'?'object-contain p-2':'object-cover group-hover:scale-105']}/></div><p class="mt-4 text-xs uppercase tracking-wider text-gold">{item.category}</p><h2 class="mt-1 text-xl leading-snug group-hover:text-gold">{item.title}</h2>{item.excerpt&&<p class="mt-2 text-sm text-neutral-600">{item.excerpt}</p>}</a></article>)}
 </div>

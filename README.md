@@ -111,6 +111,22 @@ npm run migrate:peliculas -- --all --force                # regenerar todas
 
 Sin `--force`, el comando no sobrescribe archivos Markdown existentes.
 
+### Reseñas de libros
+
+Convierte las entradas de la categoría original `Reseñas de Libros` y las guarda
+en `src/content/resenas`. Conserva el cuerpo completo, metadatos, notas al pie,
+tags e imagen destacada, y mantiene los medios como URLs de `wp-content/uploads`.
+
+```bash
+npm run migrate:books -- --stdout los-reyes-taumaturgos-de-marc-bloch  # revisar una entrada
+npm run migrate:books -- los-reyes-taumaturgos-de-marc-bloch           # convertir una entrada
+npm run migrate:books -- --all                                         # convertir las que falten
+npm run migrate:books -- --all --force                                 # regenerar todas
+```
+
+Los siete archivos creados previamente conservan sus nombres y, por lo tanto,
+sus URLs. Sin `--force`, el comando no sobrescribe archivos Markdown existentes.
+
 ## Buscador
 
 El build genera un índice estático con Pagefind. El buscador está disponible en

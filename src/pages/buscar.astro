@@ -2,8 +2,8 @@
 import Base from '../layouts/BaseLayout.astro';
 import Hero from '../components/PageHero.astro';
 ---
-<Base title="Búsqueda avanzada – SCRIPTORIUM" description="Búsqueda avanzada en los contenidos de Scriptorium.">
-  <Hero title="BÚSQUEDA AVANZADA" />
+<Base title="Búsqueda – SCRIPTORIUM" description="Búsqueda en los contenidos de Scriptorium.">
+  <Hero title="BÚSQUEDA" />
   <section class="mx-auto max-w-6xl px-5 py-14" data-pagefind-ignore>
     <form id="advanced-search" role="search">
       <label for="search-query" class="mb-2 block font-bold text-ink">Texto a buscar</label>
@@ -11,26 +11,30 @@ import Hero from '../components/PageHero.astro';
         <input id="search-query" name="q" type="search" minlength="3" autocomplete="off" placeholder="Escribe al menos 3 caracteres…" class="min-w-0 flex-1 border border-neutral-300 px-4 py-3 text-lg outline-none focus:border-gold" />
         <button class="bg-gold px-6 font-bold uppercase tracking-wider text-black">Buscar</button>
       </div>
-      <p class="mt-2 text-sm text-neutral-500">La búsqueda comienza después de 3 caracteres y una breve pausa.</p>
-
-      <div class="mt-10 grid gap-8 rounded-sm bg-parchment p-6 md:grid-cols-2">
-        <fieldset>
-          <legend class="mb-4 font-serif text-xl text-ink">Dónde buscar</legend>
-          <div class="grid gap-3 sm:grid-cols-2">
-            {['Publicaciones','Artículos','Reseñas','Páginas'].map(type => <label class="flex items-center gap-2"><input type="checkbox" name="type" value={type} checked class="h-4 w-4 accent-[#d9aa24]" /> {type}</label>)}
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend class="mb-4 font-serif text-xl text-ink">En qué parte</legend>
-          <div class="grid gap-3 sm:grid-cols-2">
-            <label class="flex items-center gap-2"><input type="checkbox" name="field" value="title" checked class="h-4 w-4 accent-[#d9aa24]" /> Título</label>
-            <label class="flex items-center gap-2"><input type="checkbox" name="field" value="author" checked class="h-4 w-4 accent-[#d9aa24]" /> Autor</label>
-            <label class="flex items-center gap-2"><input type="checkbox" name="field" value="category" checked class="h-4 w-4 accent-[#d9aa24]" /> Categoría</label>
-            <label class="flex items-center gap-2"><input type="checkbox" name="field" value="tags" checked class="h-4 w-4 accent-[#d9aa24]" /> Etiquetas</label>
-            <label class="flex items-center gap-2"><input type="checkbox" name="field" value="body" checked class="h-4 w-4 accent-[#d9aa24]" /> Contenido completo</label>
-          </div>
-        </fieldset>
-      </div>
+      <details id="advanced-options" class="group mt-10 rounded-sm bg-parchment">
+        <summary class="flex cursor-pointer list-none items-center justify-between px-6 py-4 font-bold text-ink hover:text-gold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+          Búsqueda avanzada
+          <span aria-hidden="true" class="text-xl transition-transform group-open:rotate-180">⌄</span>
+        </summary>
+        <div class="grid gap-8 border-t border-black/10 p-6 md:grid-cols-2">
+          <fieldset>
+            <legend class="mb-4 font-serif text-xl text-ink">Dónde buscar</legend>
+            <div class="grid gap-3 sm:grid-cols-2">
+              {['Publicaciones','Artículos','Reseñas','Páginas'].map(type => <label class="flex items-center gap-2"><input type="checkbox" name="type" value={type} checked class="h-4 w-4 accent-[#d9aa24]" /> {type}</label>)}
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend class="mb-4 font-serif text-xl text-ink">En qué parte</legend>
+            <div class="grid gap-3 sm:grid-cols-2">
+              <label class="flex items-center gap-2"><input type="checkbox" name="field" value="title" checked class="h-4 w-4 accent-[#d9aa24]" /> Título</label>
+              <label class="flex items-center gap-2"><input type="checkbox" name="field" value="author" checked class="h-4 w-4 accent-[#d9aa24]" /> Autor</label>
+              <label class="flex items-center gap-2"><input type="checkbox" name="field" value="category" checked class="h-4 w-4 accent-[#d9aa24]" /> Categoría</label>
+              <label class="flex items-center gap-2"><input type="checkbox" name="field" value="tags" checked class="h-4 w-4 accent-[#d9aa24]" /> Etiquetas</label>
+              <label class="flex items-center gap-2"><input type="checkbox" name="field" value="body" checked class="h-4 w-4 accent-[#d9aa24]" /> Contenido completo</label>
+            </div>
+          </fieldset>
+        </div>
+      </details>
     </form>
 
     <div id="search-status" class="mt-10 border-b border-gold pb-3 font-bold" aria-live="polite"></div>
@@ -91,7 +95,10 @@ import Hero from '../components/PageHero.astro';
     const types = checkedValues('type');
     const fields = checkedValues('field');
 
-    history.replaceState(null, '', query ? `/buscar/?q=${encodeURIComponent(query)}` : '/buscar/');
+    const url = new URL('/buscar/', location.origin);
+    if (query) url.searchParams.set('q', query);
+    if (fields.length !== 5) fields.forEach(field => url.searchParams.append('field', field));
+    history.replaceState(null, '', `${url.pathname}${url.search}`);
     resultsElement.innerHTML = '';
     if (query.length < minimumLength) {
       status.textContent = query ? `Escribe al menos ${minimumLength} caracteres.` : '';
@@ -135,6 +142,12 @@ import Hero from '../components/PageHero.astro';
   input.addEventListener('input', scheduleSearch);
   form.addEventListener('change', () => { if (input.value.trim().length >= minimumLength) runSearch(); });
 
-  const initialQuery = new URLSearchParams(location.search).get('q') || '';
+  const initialParams = new URLSearchParams(location.search);
+  const initialFields = initialParams.getAll('field');
+  if (initialFields.length) {
+    form.querySelectorAll('input[name="field"]').forEach(item => { item.checked = initialFields.includes(item.value); });
+    document.querySelector('#advanced-options').open = true;
+  }
+  const initialQuery = initialParams.get('q') || '';
   if (initialQuery) { input.value = initialQuery; scheduleSearch(); }
 </script>
