@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n22 – 2019"
 description: "Link de descarga / lectura: http://bit.ly/scriptorium22 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n22-2019 En este número: Palabras iniciales ¿Son importantes las leyendas a la hora de hacer historia? por Franco D’Acunto Arquetipos de buena y mala mujer en las leyendas de Castilla. Un recorrido comparativo por los deberes conyugales de las mujeres en la alta nobleza \\[…\\]"
-image: "/assets/images/scriptorium_022-725x1024.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/12/scriptorium_022-725x1024.jpg"
 imageAlt: "Portada de Scriptorium n22 – 2019"
 date: "2019-12-31T17:14:58"
 year: 2019

@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n24 – 2020"
 description: "Descargar número En este número: Palabras iniciales Las mujeres nativas de América según la cosmovisión del hombre europeo de la Baja Edad Media por Paula D. Cava Los sonidos de la guerra. Apreciaciones sonoras de la batalla de Crécy, 1346 por José Francisco Vera Pizaña Reseña de serie: She-Wolves: England´s Early Queens por Miguel Ángel \\[…\\]"
-image: "/assets/images/scriptorium_024.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2020/11/scriptorium_024.jpg"
 imageAlt: "Portada de Scriptorium n24 – 2020"
 date: "2020-11-06T01:05:07"
 year: 2020

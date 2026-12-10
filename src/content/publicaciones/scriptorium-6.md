@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n6 – 2014"
 description: "Descargar número Otros enlaces de la revista Link de descarga / lectura: http://bit.ly/scriptorium6-2014 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n6-2014"
-image: "/assets/images/scriptoriumn6.png"
+image: "https://scriptorium.com.ar/wp-content/uploads/2014/12/scriptoriumn6.png"
 imageAlt: "Portada de Scriptorium n6 – 2014"
 date: "2014-12-10T00:02:30"
 year: 2014

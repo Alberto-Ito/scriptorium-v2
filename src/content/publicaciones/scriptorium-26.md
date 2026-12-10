@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n26 – 2021"
 description: "Primer número de Scriptorium: desde las Cátedras del 2021, con trabajos de"
-image: "/assets/images/scriptorium-n26_tapa-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2021/06/scriptorium-n26_tapa-scaled.jpg"
 imageAlt: "Portada de Scriptorium n26 – 2021"
 date: "2021-06-06T16:13:06"
 year: 2021

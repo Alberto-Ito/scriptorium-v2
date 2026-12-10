@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n21 – 2019"
 description: "Link de descarga / lectura: http://bit.ly/scriptorium21 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n21-2019 En este número: Palabras iniciales CÁTEDRA UNIVERSIDAD NACIONAL DE LA PAMPA Medievalismo, animación y didáctica por Juan Cruz López Rasch CÁTEDRA UNIVERSIDAD NACIONAL DEL NORDESTE Celestina, en aula interactiva universitaria por Laura Conci y Lucía Muñoz CÁTEDRA UNIVERSIDAD DE LA LAGUNA (ESPAÑA) Hacer Historia \\[…\\]"
-image: "/assets/images/scriptorium_021.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/11/scriptorium_021.jpg"
 imageAlt: "Portada de Scriptorium n21 – 2019"
 date: "2019-11-18T17:13:49"
 year: 2019

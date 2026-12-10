@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n33 – 2022"
 description: "Número 33 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_033-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2023/02/scriptorium_033-scaled.jpg"
 imageAlt: "Portada de Scriptorium n33 – 2022"
 date: "2023-02-15T00:20:27"
 year: 2022

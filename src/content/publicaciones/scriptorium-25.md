@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n25 – 2020"
 description: "Último número del 2020 de la revista dedicada a Historia Medieval (Universidad Católica Argentina) dedicada a las Fiestas y Festividades Medievales."
-image: "/assets/images/scriptorium_025.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2020/12/scriptorium_025.jpg"
 imageAlt: "Portada de Scriptorium n25 – 2020"
 date: "2020-12-30T20:06:05"
 year: 2020

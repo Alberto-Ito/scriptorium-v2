@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n7 – 2015"
 description: "Descargar número Otros enlaces de la revista Link de descarga / lectura: http://bit.ly/scriptorium7-2015 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n7-2015"
-image: "/assets/images/scriptoriumn7.png"
+image: "https://scriptorium.com.ar/wp-content/uploads/2015/08/scriptoriumn7.png"
 imageAlt: "Portada de Scriptorium n7 – 2015"
 date: "2015-08-17T23:55:52"
 year: 2015

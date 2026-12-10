@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n28 – 2021"
 description: "Número 28 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_028-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2021/11/scriptorium_028-scaled.jpg"
 imageAlt: "Portada de Scriptorium n28 – 2021"
 date: "2021-11-20T11:43:56"
 year: 2021

@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n27 – 2021"
 description: "Número 27 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_027.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2021/08/scriptorium_027.jpg"
 imageAlt: "Portada de Scriptorium n27 – 2021"
 date: "2021-08-06T00:26:26"
 year: 2021

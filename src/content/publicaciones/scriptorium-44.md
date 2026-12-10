@@ -1,14 +1,14 @@
 ---
 title: "Scriptorium n44 – 2025"
 description: "Número 43 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_0442_pages-to-jpg-0001-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2025/11/scriptorium_0442_pages-to-jpg-0001-scaled.jpg"
 imageAlt: "Portada de Scriptorium n44 – 2025"
 date: "2025-11-15T10:42:00"
 year: 2025
 order: 44
 category: "Desde las cátedras"
 sourceUrl: "https://scriptorium.com.ar/scriptorium-n44-2025/"
-pdfUrl: "/assets/pdfs/SCRIPTORIUM-N44-2025.pdf"
+pdfUrl: "https://scriptorium.com.ar/wp-content/uploads/2025/11/SCRIPTORIUM-N44-2025.pdf"
 pages: 49
 tags: ["2025","desde las catedras","docentes","estudiantes","publicaciones","scriptorium","Universidad","universidades"]
 ---

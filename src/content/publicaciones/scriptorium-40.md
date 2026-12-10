@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n40 – 2024"
 description: "Número 40 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_040-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2024/11/scriptorium_040-scaled.jpg"
 imageAlt: "Portada de Scriptorium n40 – 2024"
 date: "2024-11-01T11:17:57"
 year: 2024

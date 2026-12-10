@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n41 – 2024"
 description: "Número 41 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_041-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2024/12/scriptorium_041-scaled.jpg"
 imageAlt: "Portada de Scriptorium n41 – 2024"
 date: "2024-12-27T18:01:56"
 year: 2024

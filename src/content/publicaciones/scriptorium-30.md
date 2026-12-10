@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n30 – 2022"
 description: "Número 30 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_030-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2022/05/scriptorium_030-scaled.jpg"
 imageAlt: "Portada de Scriptorium n30 – 2022"
 date: "2022-05-17T21:59:33"
 year: 2022

@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n11 – 2017"
 description: "Link de descarga / lectura: SCRIPTORIUM-n11-2017 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n11-2017 En este número: Palabras iniciales por Mariana Zapatero y Gerardo Rodríguez CÁTEDRA UNIVERSIDAD CATÓLICA ARGENTINA La guerra medieval: primeros aprendizajes por Mariana Zapatero y Cecilia Bahr Una mujer en la guerra por Brenda Froschauer Guerra Santa — Guerra Justa por Cynthia Papi Guerra y literatura: el poema de Waltharius por Lucas \\[…\\]"
-image: "/assets/images/scriptorium_011.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2017/05/scriptorium_011.jpg"
 imageAlt: "Portada de Scriptorium n11 – 2017"
 date: "2017-05-18T23:53:27"
 year: 2017

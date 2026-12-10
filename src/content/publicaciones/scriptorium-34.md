@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n34 – 2023"
 description: "Número 34 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_034-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2023/06/scriptorium_034-scaled.jpg"
 imageAlt: "Portada de Scriptorium n34 – 2023"
 date: "2023-06-20T22:04:55"
 year: 2023

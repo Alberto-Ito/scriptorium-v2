@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n12 – 2017"
 description: "Link de descarga / lectura: SCRIPTORIUM-n12-2017 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n12-2017 En este número: Palabras iniciales por Mariana Zapatero y Gerardo Rodríguez La Edad Media dice: “¡presente!” en la Feria del Libro por Franco D’acunto, Diego Verona y Maryluna Santos Giraldo Reseña de película: Paseo por el amor y la muerte por Florencia Hidalgo Historia y Memoria: Entrevista al \\[…\\]"
-image: "/assets/images/scriptorium_012.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2017/07/scriptorium_012.jpg"
 imageAlt: "Portada de Scriptorium n12 – 2017"
 date: "2017-07-14T15:05:38"
 year: 2017

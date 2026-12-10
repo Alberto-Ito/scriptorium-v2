@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n42 – 2025"
 description: "Número 42 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_042-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2025/06/scriptorium_042-scaled.jpg"
 imageAlt: "Portada de Scriptorium n42 – 2025"
 date: "2025-06-26T16:48:52"
 year: 2025

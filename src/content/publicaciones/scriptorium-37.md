@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n37 – 2023"
 description: "Número 37 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_037-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2024/05/scriptorium_037-scaled.jpg"
 imageAlt: "Portada de Scriptorium n37 – 2023"
 date: "2024-05-31T16:57:40"
 year: 2023

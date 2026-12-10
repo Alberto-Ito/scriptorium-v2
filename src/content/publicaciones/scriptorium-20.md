@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n20 – 2019"
 description: "Link de descarga / lectura: http://bit.ly/scriptorium20 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n20-2019 En este número: Palabras iniciales Deconstruyendo el Cuento de la Esposa de Bath por María Laura de Brito Crónica de las I Jornadas Castillos de Teruel (España) Patrimonio histórico y didáctica sobre el tablero por Miguel Ángel Pallarés Jiménez Reseña de Película: Outlaw King por \\[…\\]"
-image: "/assets/images/scriptorium_020.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/09/scriptorium_020.jpg"
 imageAlt: "Portada de Scriptorium n20 – 2019"
 date: "2019-09-06T22:12:45"
 year: 2019

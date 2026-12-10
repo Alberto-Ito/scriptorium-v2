@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n31 – 2022"
 description: "Número 31 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_031-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2022/08/scriptorium_031-scaled.jpg"
 imageAlt: "Portada de Scriptorium n31 – 2022"
 date: "2022-08-26T14:04:02"
 year: 2022

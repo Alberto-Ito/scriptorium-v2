@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n35 – 2023"
 description: "Número 35 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/0001-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2023/09/0001-scaled.jpg"
 imageAlt: "Portada de Scriptorium n35 – 2023"
 date: "2023-09-03T14:13:13"
 year: 2023

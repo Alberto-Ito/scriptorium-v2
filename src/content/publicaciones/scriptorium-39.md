@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n39 – 2024"
 description: "Número 39 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_039-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2024/08/scriptorium_039-scaled.jpg"
 imageAlt: "Portada de Scriptorium n39 – 2024"
 date: "2024-08-22T00:31:44"
 year: 2024

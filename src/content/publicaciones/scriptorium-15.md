@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n15 – 2018"
 description: "Link de descarga / lectura: https://goo.gl/eUwL88 Link de lectura online (ISSU): https://issuu.com/scriptoriumrevista/docs/scriptorium-n15-2018 En este número: Palabras iniciales CÁTEDRA UNIVERSIDAD CATÓLICA ARGENTINA Cátedra de Historia Medieval – Facultad de Ciencias Sociales Los Oficios de la Edad Media: El panadero en el Livre des Métiers por Federico Andrés D’Urso El Chartularium Universitatis Parisiensis: algunas características de la enseñanza en la \\[…\\]"
-image: "/assets/images/scriptorium_015.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/07/scriptorium_015.jpg"
 imageAlt: "Portada de Scriptorium n15 – 2018"
 date: "2018-07-14T13:56:18"
 year: 2018

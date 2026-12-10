@@ -1,6 +1,6 @@
 ---
 title: "San Blas: Una veneración sin fronteras"
-image: "/assets/images/SVETI_VLAHO_-_KORICA_-_ENG-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/09/SVETI_VLAHO_-_KORICA_-_ENG-900x506.jpg"
 imageAlt: "Portada de San Blas: Una veneración sin fronteras"
 order: 3
 category: "Artículos"

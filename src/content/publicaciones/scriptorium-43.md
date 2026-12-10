@@ -1,7 +1,7 @@
 ---
 title: "Scriptorium n43 – 2025"
 description: "Número 43 de la Revista Scriptorium donde participan historiadores, investigadores y estudiantes dedicados a la Historia Medieval."
-image: "/assets/images/scriptorium_043-scaled.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2025/09/scriptorium_043-scaled.jpg"
 imageAlt: "Portada de Scriptorium n43 – 2025"
 date: "2025-09-15T15:16:12"
 year: 2025

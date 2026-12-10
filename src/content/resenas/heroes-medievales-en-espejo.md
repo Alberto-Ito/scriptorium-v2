@@ -1,6 +1,6 @@
 ---
 title: "Héroes medievales en espejo. Personajes históricos y literarios de la Edad Media"
-image: "/assets/images/Reseña-Héroes-antiguos-Tapa-libro.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2020/01/Rese%C3%B1a-H%C3%A9roes-antiguos-Tapa-libro.jpg"
 imageAlt: "Portada del libro Héroes medievales en espejo"
 order: 7
 category: "Reseñas de Libros"
