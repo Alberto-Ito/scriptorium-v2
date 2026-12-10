@@ -105,10 +105,13 @@ import Hero from '../components/PageHero.astro';
     status.textContent = 'Buscando…';
     try {
       const api = await loadPagefind();
-      const response = await api.search(query, { filters: { tipo: types } });
+      const response = await api.search(query);
       const loaded = await Promise.all(response.results.map(result => result.data()));
       if (sequence !== searchSequence) return;
-      const exact = loaded.filter(data => matchesEveryTerm(query, selectedText(data, fields)));
+      const exact = loaded.filter(data => {
+        const resultTypes = data.filters?.tipo || [];
+        return types.some(type => resultTypes.includes(type)) && matchesEveryTerm(query, selectedText(data, fields));
+      });
       renderResults(exact, query);
     } catch (error) {
       console.error(error);
