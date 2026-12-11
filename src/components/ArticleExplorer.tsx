@@ -71,8 +71,9 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
       </article>)}
     </div> : <p className="py-14 text-center text-lg text-neutral-600">No hay artículos que coincidan con los filtros seleccionados.</p>}
 
-    {shown.length < filtered.length && <div className="mt-12 text-center">
-      <button type="button" onClick={() => setLimit((value) => value + PAGE_SIZE)} className="border border-gold bg-gold px-7 py-3 text-sm font-semibold uppercase tracking-wider text-black transition hover:bg-transparent">Mostrar más</button>
-    </div>}
+    <div className="mt-12 flex flex-wrap justify-center gap-3">
+      {shown.length < filtered.length && <button type="button" onClick={() => setLimit((value) => value + PAGE_SIZE)} className="rounded-xl bg-ink px-7 py-3 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-gold hover:text-black">Mostrar más</button>}
+      <a href="/category/articulos/archivo/" className="rounded-xl border border-neutral-300 px-7 py-3 text-sm font-bold uppercase tracking-wider text-neutral-700 transition hover:border-gold hover:text-gold">Ver archivo completo</a>
+    </div>
   </>;
 }

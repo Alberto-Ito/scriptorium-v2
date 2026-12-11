@@ -8,7 +8,21 @@ const reviews=byDate(await getCollection('resenas')).map(toCard);
 const latest=publications[0];
 ---
 <Base title="SCRIPTORIUM – Viviendo la historia medieval, juntos.">
- <section class="relative min-h-[560px] overflow-hidden bg-black"><img src={latest.image} alt="Última publicación de Scriptorium" class="absolute inset-0 h-full w-full object-cover opacity-45"/><div class="relative mx-auto flex min-h-[560px] max-w-6xl items-center px-5"><div class="max-w-2xl text-white"><p class="text-sm uppercase tracking-[.3em] text-gold">Ya disponible · Nueva publicación</p><h1 class="my-4 text-5xl text-white md:text-7xl">{latest.title}</h1><p class="mb-8 text-lg">{latest.excerpt}</p><a href={latest.href} class="inline-block bg-gold px-7 py-3 font-bold uppercase tracking-wider text-black">Ver publicación</a></div></div></section>
+ <section class="bg-black text-white">
+  <div class="mx-auto grid max-w-7xl lg:min-h-[600px] lg:grid-cols-2">
+   <div class="flex items-center justify-center bg-neutral-950 p-5 sm:p-8 lg:p-12">
+    <img src={latest.image} alt="Última publicación de Scriptorium" class="max-h-[420px] w-full object-contain lg:max-h-[520px]"/>
+   </div>
+   <div class="flex items-center px-6 py-10 sm:px-10 sm:py-14 lg:px-14">
+    <div class="max-w-xl">
+     <p class="text-xs uppercase tracking-[.3em] text-gold sm:text-sm">Ya disponible · Nueva publicación</p>
+     <h1 class="my-4 text-4xl leading-tight text-white sm:text-5xl lg:text-6xl">{latest.title}</h1>
+     {latest.excerpt&&<p class="mb-8 text-base leading-relaxed text-neutral-200 sm:text-lg">{latest.excerpt}</p>}
+     <a href={latest.href} class="inline-block rounded-xl bg-gold px-7 py-3 font-bold uppercase tracking-wider text-black transition hover:bg-white">Ver publicación</a>
+    </div>
+   </div>
+  </div>
+ </section>
  <section class="mx-auto max-w-4xl px-5 py-20 text-center"><p class="text-2xl font-serif leading-relaxed">SCRIPTORIUM es una publicación semestral destinada a la difusión de las múltiples manifestaciones del período medieval, desde diversas perspectivas de observación.</p></section>
  <section class="bg-parchment py-20"><div class="mx-auto max-w-6xl px-5"><h2 class="mb-10 text-center text-4xl">Últimas publicaciones</h2><CardGrid items={publications.slice(0,6)}/></div></section>
  <section class="mx-auto max-w-6xl px-5 py-20"><h2 class="mb-10 text-center text-4xl">Artículos</h2><CardGrid items={articles.slice(0,6)}/></section>
