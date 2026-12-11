@@ -1,0 +1,33 @@
+---
+import {getCollection} from 'astro:content';
+import Base from '../../../layouts/BaseLayout.astro';
+import Hero from '../../../components/PageHero.astro';
+import CardGrid from '../../../components/CardGrid.astro';
+import {toCard} from '../../../lib/content';
+
+const articles=(await getCollection('articulos',({data})=>!data.draft))
+  .sort((a,b)=>(b.data.date?.valueOf()??b.data.order)-(a.data.date?.valueOf()??a.data.order));
+const groups=new Map<string,typeof articles>();
+for(const article of articles){
+  const year=String(article.data.year??article.data.date?.getFullYear()??'Sin fecha');
+  groups.set(year,[...(groups.get(year)??[]),article]);
+}
+---
+<Base title="Archivo de artículos – SCRIPTORIUM" contentType="Artículos">
+  <Hero title="Archivo de artículos"/>
+  <section class="mx-auto max-w-6xl px-5 py-16">
+    <div class="mb-12 flex flex-wrap items-center justify-between gap-4">
+      <p class="max-w-2xl text-neutral-600">Todos los artículos de Scriptorium organizados cronológicamente.</p>
+      <a href="/category/articulos/" class="text-sm font-semibold uppercase tracking-wider text-gold hover:text-ink">Volver a artículos</a>
+    </div>
+    <div class="space-y-16">
+      {[...groups].map(([year,entries])=><section aria-labelledby={`year-${year}`}>
+        <div class="mb-7 flex items-baseline gap-4 border-b border-gold pb-3">
+          <h2 id={`year-${year}`} class="text-3xl">{year}</h2>
+          <span class="text-sm text-neutral-500">{entries.length} {entries.length===1?'artículo':'artículos'}</span>
+        </div>
+        <CardGrid items={entries.map(toCard)}/>
+      </section>)}
+    </div>
+  </section>
+</Base>

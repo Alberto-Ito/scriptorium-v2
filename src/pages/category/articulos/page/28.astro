@@ -1,7 +1,16 @@
 ---
-import {getCollection} from 'astro:content';
-import Base from '../../../../layouts/BaseLayout.astro'; import Hero from '../../../../components/PageHero.astro'; import CardGrid from '../../../../components/CardGrid.astro';
-import {toCard} from '../../../../lib/content';
-const oldArticles=(await getCollection('articulos',({data})=>data.legacyPage===28&&!data.draft)).sort((a,b)=>b.data.order-a.data.order).map(toCard);
+const destination='/category/articulos/archivo/';
 ---
-<Base title="Artículos – Página 28 – SCRIPTORIUM"><Hero title="Artículos"/><section class="mx-auto max-w-6xl px-5 py-16"><CardGrid items={oldArticles}/><nav class="mt-14 flex justify-center gap-2"><a href="/category/articulos/" class="border px-4 py-2">Primero</a><span class="bg-gold px-4 py-2">28</span></nav></section></Base>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <meta http-equiv="refresh" content={`0;url=${destination}`}/>
+    <link rel="canonical" href={new URL(destination,Astro.site)}/>
+    <title>Archivo de artículos – SCRIPTORIUM</title>
+  </head>
+  <body>
+    <p><a href={destination}>Ir al archivo de artículos</a></p>
+  </body>
+</html>
