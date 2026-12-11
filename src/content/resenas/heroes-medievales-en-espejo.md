@@ -1,10 +1,37 @@
 ---
 title: "Héroes medievales en espejo. Personajes históricos y literarios de la Edad Media"
-image: "https://scriptorium.com.ar/wp-content/uploads/2020/01/Rese%C3%B1a-H%C3%A9roes-antiguos-Tapa-libro.jpg"
-imageAlt: "Portada del libro Héroes medievales en espejo"
+description: "Héroes medievales en espejo. Personajes históricos y literarios de la Edad Media es una obra colaborativa destinada a los estudiantes de las carreras de Letras y de Lenguas Extranjeras de la Facultad…"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/03/Screenshot_2019-03-17-scriptorium_018-pdf.png"
+imageAlt: "Héroes medievales en espejo. Personajes históricos y literarios de la Edad Media Lidia Raquel Miranda (editora) ISBN 978-950-863-333-0 Santa Rosa: Ed UnLPam 2018 181 páginas"
+date: "2019-03-17T14:44:03"
+year: 2019
 order: 7
 category: "Reseñas de Libros"
+sourceUrl: "https://scriptorium.com.ar/heroes-medievales-en-espejo-personajes-historicos-y-literarios-de-la-edad-media/"
+tags: ["2018","literatura","n18","Universidad nacional de la pampa"]
 featured: true
 ---
 
-<!-- Agregar aquí el cuerpo de la reseña cuando esté disponible. -->
+*Héroes medievales en espejo. Personajes históricos y literarios de la Edad Media* es una obra colaborativa destinada a los estudiantes de las carreras de Letras y de Lenguas Extranjeras de la Facultad de Ciencias Humanas de la Universidad Nacional de La Pampa, editada por Lidia Raquel Miranda y que incluye capítulos de su autoría y de David Rodríguez Chaves. Se trata de un libro de texto sustentado en el análisis de figuras destacadas de la historia y la literatura medieval, que busca relacionar estas dos disciplinas y facilitar a los estudiantes la comprensión de la cultura de la Edad Media a través de los ejemplos concretos de sus actores sociales.
+
+![](https://scriptorium.com.ar/wp-content/uploads/2019/03/Screenshot_2019-03-17-scriptorium_018-pdf.png)
+
+*<sup>Héroes medievales en espejo. Personajes históricos y literarios de la Edad Media Lidia Raquel Miranda (editora) ISBN 978-950-863-333-0 Santa Rosa: Ed UnLPam 2018 181 páginas</sup>*
+
+El volumen se organiza en varios capítulos que se concentran en determinados hombres y mujeres de la historia del Medioevo que la literatura ha transformado en personajes de sus páginas, ya sea por su relevancia social, política o religiosa o por sus connotaciones culturales. Pese a que muchos de ellos han tenido una pervivencia a lo largo de los siglos y son, por ende, conocidos en la actualidad, el libro fue compuesto para que los estudiantes dispongan de herramientas conceptuales que les permitan abandonar, paulatinamente, las aproximaciones ingenuas al conocimiento de los personajes seleccionados.
+
+La decisión de elaborar el manual tiene su raíz en las necesidades diagnosticadas en las asignaturas en las que estudiamos la literatura medieval. El trabajo en las aulas nos ha mostrado la carencia, en muchos alumnos, de preparación en la historia y la cultura del período, lo cual, en la mayoría de los casos, impide una interpretación significativa de las manifestaciones literarias más importantes. En la concepción del libro influyeron también las lecturas que sostenidamente realizamos como docentes e investigadores, muchas de las cuales inspiraron un posible camino de análisis, sustentado en una serie de hombres y mujeres famosos de la civilización occidental que pueden ser considerados símbolos reveladores de una sociedad y una época.
+
+Tampoco estuvo ausente en la creación de nuestro libro la necesidad de valorizar y jerarquizar, de un modo explícito, los estudios medievales frente a los cuestionamientos y falsos juicios que en los últimos tiempos se han sostenido respecto de la utilidad y vitalidad del área de especialidad, muchos de ellos, lamentablemente, esgrimidos por referentes políticos y académicos de renombre de nuestro país. En tal sentido, nuestro modesto libro de texto es una voz que se alza contra la tendenciosa idea de que el medievalismo es una actividad ajena a los intereses del país y sin utilidad específica.
+
+Todos los objetivos propuestos en la publicación son ambiciosos, por ello es correcto señalar las limitaciones que tiene el volumen. En primer lugar, nos fue imposible considerar la totalidad de personajes ‘famosos’ de la Edad Media. Hemos seleccionado, entonces, algunos héroes en función de su protagonismo o relevancia en algunos de los textos literarios que nos ocupan en las asignaturas: el Rey Arturo, Carlomagno, El Cid Campeador, Santa Oria, los amantes de Rímini, Ricardo Corazón de León, Saladino y Federico Barbarroja. Como se advierte, son pocas las mujeres analizadas y solo un personaje no cristiano aparece en el texto. Ello se debe, al menor espacio ocupado por ellos en los distintos documentos. En segundo término, hemos acotado el examen a los personajes medievales que aparecen en las obras, es decir que importantes figuras de la Antigüedad y del primer cristianismo, por ejemplo, no forman parte del objeto de análisis. Por último, no integran las páginas del manual los grandes personajes imaginarios de la Edad Media que alberga la literatura, a pesar de su gran importancia y eficacia para la representación de la condición humana en el Medioevo. Las omisiones nos señalan, de alguna manera, la agenda de trabajo para futuras redacciones.
+
+Como decíamos antes, el texto está destinado a estudiantes de grado que cursan asignaturas de literatura: principalmente Literatura Española I, pero también Literatura en Lenguas Romances, Literatura en Lenguas Anglosajonas y Germánicas y Literatura Medieval y del Renacimiento. Sin embargo, su alcance puede llegar a un público más extendido ya que no se trata de un libro crítico o teórico sobre distintos ámbitos relacionados con la representación discursiva de las figuras referenciales. Tampoco es un libro simplemente descriptivo de una colección de personajes sin fundamento contextual. Por ello, la lectura del texto no exige un lector altamente especializado sino uno que se preocupa por su formación; es decir que exige algunas lecturas previas (como en el caso de los estudiantes) o un auténtico interés en la producción intelectual de la Edad Media (como puede ser el de otros potenciales receptores).
+
+En relación con esos posibles destinatarios, Héroes medievales en espejo. Personajes históricos y literarios de la Edad Media está redactado en torno de un eje principal que es la figura del héroe o los héroes elegidos en cada capítulo. Así, cada sección presenta el personaje histórico para luego concentrarse en su representación literaria, con énfasis en la obra, el género literario, su valor estético e ideológico y sus proyecciones a otras artes y épocas. Además, cada capítulo culmina con un apartado final de actividades previstas para el trabajo en el aula, para que los temas desemboquen en una consolidación de los aspectos concernientes al período medieval y en posibilidades de transferencia concretas. Sin embargo, a pesar de seguir este diseño general y articularse en el conjunto de la obra, cada capítulo resulta un todo en sí mismo, redactado de manera original ya que ha sido elaborado de acuerdo con las particularidades de tratamiento que impone cada obra literaria y cada personaje histórico, con los intereses de las cátedras puntuales que los estudian y con el estilo y la modalidad adoptadas en las propias investigaciones sobre dichas obras.
+
+Los capítulos se completan con ilustraciones de distinto tipo, principalmente fotos de nuestra autoría, igitalizadas ad hoc o facilitadas por colaboradores a quienes reconocemos enormemente sus aportes. Asimismo, agradecemos a Jorge Ferrari su revisión de los aspectos históricos del análisis, pues su ayuda en este sentido ha sido inestimable para los autores, que estamos formados en el campo de los estudios literarios.
+
+David Rodríguez Chaves (Arg)
+Facultad de Ciencias Humanas Universidad Nacional de La Pampa / IDEAE (Instituto Interdisciplinario de Estudios Americanos y Europeos)
+[davercmail@gmail.com](mailto:davercmail@gmail.com)
