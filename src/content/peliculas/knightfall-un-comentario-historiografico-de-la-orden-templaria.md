@@ -1,7 +1,7 @@
 ---
 title: "Knightfall: un comentario historiográfico de la orden templaria"
 description: "Knightfall[1] es una serie de televisión de ficción histórica ambientada en la historia de los Caballeros Templarios durante la época de Felipe IV de Francia (1268‑1314) y Juana de Francia y de…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/knightfall-poster-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/knightfall-poster.jpg"
 imageAlt: "Afiche promocional (2017)"
 date: "2018-10-28T01:10:18"
 year: 2018

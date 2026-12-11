@@ -1,7 +1,7 @@
 ---
 title: "El legado andalusí"
 description: "Actualmente, a la hora de llevar a cabo un estudio histórico no se puede negar la gran ayuda que prestan las artes audiovisuales para entrar al contexto de civilizaciones tan lejanas para nosotros por…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/El_Legado_Andalusi_DVD_1-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/El_Legado_Andalusi_DVD_1.jpg"
 imageAlt: "El_Legado_Andalusi_DVD_1"
 date: "2019-10-05T15:57:07"
 year: 2019

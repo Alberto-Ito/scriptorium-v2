@@ -1,7 +1,7 @@
 ---
 title: "The King’s Letters"
 description: "The King’s Letters es una película surcoreana lanzada en el año 2019, dirigida por Jo Chul-hyun. Este drama histórico se encuentra co-protagonizado por Song Kang-ho (Parasite, Memories of Murder) y…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2026/01/img109-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2026/01/img109.jpg"
 imageAlt: "img109"
 date: "2026-03-18T15:01:08"
 year: 2026

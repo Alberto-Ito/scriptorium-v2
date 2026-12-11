@@ -1,7 +1,7 @@
 ---
 title: "Ancient Rome: The rise and fall of an Empire. Un comentario historiográfico del Imperio Romano a través de los medios audiovisuales."
 description: "Ancient Rome: The rise and fall of an Empire es una miniserie producida y maquetada por la cadena de televisión B.B.C. Está dirigida y escrita por varios equipos de guionistas y directores que crean…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/ar-900x506.png"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/ar.png"
 imageAlt: "ar"
 date: "2019-10-05T18:02:09"
 year: 2019

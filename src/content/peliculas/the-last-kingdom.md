@@ -1,7 +1,7 @@
 ---
 title: "The Last Kingdom"
 description: "Basada en la serie de novelas The Saxon Stories (Sajones, vikingos y normandos) del novelista y periodista Bernard Cornwell, The Last Kingdom es una serie – en curso – que sigue la vida de Uhtred de…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2021/08/MV5BMjE1MzYzNjk3OF5BMl5BanBnXkFtZTgwMzk0MzYwNzE@._V1_-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2021/08/MV5BMjE1MzYzNjk3OF5BMl5BanBnXkFtZTgwMzk0MzYwNzE@._V1_.jpg"
 imageAlt: "MV5BMjE1MzYzNjk3OF5BMl5BanBnXkFtZTgwMzk0MzYwNzE@._V1_"
 date: "2021-08-25T09:00:00"
 year: 2021

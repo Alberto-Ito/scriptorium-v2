@@ -1,7 +1,7 @@
 ---
 title: "She-Wolves: England´s Early Queens"
 description: "She-Wolves[1] es el nombre que la historiadora Helen Castor ha dado a una pequeña producción de tres documentales que versan sobre importantes figuras femeninas del medievo y la modernidad inglesa y…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2020/11/53a3e5e089a283bf1a330508bf61685bedd61a74-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2020/11/53a3e5e089a283bf1a330508bf61685bedd61a74.jpg"
 imageAlt: "53a3e5e089a283bf1a330508bf61685bedd61a74"
 date: "2020-11-11T14:31:36"
 year: 2020

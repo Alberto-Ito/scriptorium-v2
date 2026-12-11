@@ -1,7 +1,7 @@
 ---
 title: "The Last Kingdom: Seven Kings Must Die (reseña)"
 description: "The Last Kingdom: Seven Kings Must Die (2023) es la película con la que se cierran las cinco temporadas de The Last Kingdom, la adaptación de Netflix de la magnífica saga literaria The Saxon Stories…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2023/10/thumbnail_01-Seven-Kings-Must-Die-Poster-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2023/10/thumbnail_01-Seven-Kings-Must-Die-Poster.jpg"
 imageAlt: "thumbnail_01 - Seven Kings Must Die - Poster"
 date: "2023-11-22T07:00:00"
 year: 2023

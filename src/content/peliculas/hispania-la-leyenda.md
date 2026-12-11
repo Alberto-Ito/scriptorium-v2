@@ -1,7 +1,7 @@
 ---
 title: "Hispania, La Leyenda"
 description: "Hispania, La Leyenda es una serie de televisión ambientada en la Península Ibérica a mediados del siglo II a. C. Está producida y maquetada por la empresa Bambú Producciones y ha sido posible su…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/HISPANIA-900x506.png"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/HISPANIA.png"
 imageAlt: "Afiche promocional (2010)"
 date: "2018-10-28T02:44:39"
 year: 2018

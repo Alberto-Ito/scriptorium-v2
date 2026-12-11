@@ -1,7 +1,7 @@
 ---
 title: "Visión. La Historia de Hildegarda de Bingen"
 description: "El film que nos ocupa narra la vida de Hildegard Von Bingen, abadesa benedictina alemana durante el siglo XII, quién se destacará como una relevante y multifacética figura de su tiempo, cuya vida y…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2019/04/Visi_n_La_historia_de_Hildegard_Von_Bingen-113552563-large-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/04/Visi_n_La_historia_de_Hildegard_Von_Bingen-113552563-large.jpg"
 imageAlt: "Visi_n_La_historia_de_Hildegard_Von_Bingen-113552563-large"
 date: "2019-04-07T20:24:29"
 year: 2019

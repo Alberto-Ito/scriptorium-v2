@@ -1,7 +1,7 @@
 ---
 title: "Toledo, cruce de destinos"
 description: "Toledo, cruce de destinos es una producción histórica televisiva que recrea el reinado de Alfonso X “el Sabio”, a finales del siglo XIII. La serie reproduce la vida política, la sociedad toledana y…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/toledo-cruce-de-destinos-novela-espanola-en-dvds-D_NQ_NP_629110-MLA28911935183_122018-F-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/toledo-cruce-de-destinos-novela-espanola-en-dvds-D_NQ_NP_629110-MLA28911935183_122018-F.jpg"
 imageAlt: "toledo-cruce-de-destinos-novela-espanola-en-dvds-D_NQ_NP_629110-MLA28911935183_122018-F"
 date: "2019-10-05T16:33:24"
 year: 2019

@@ -1,7 +1,7 @@
 ---
 title: "Over the Garden Wall (reseña)"
 description: "Over the Garden Wall (2014), más conocida en los países hispanohablantes como Más allá del jardín, es una miniserie de animación creada por Patrick McHale y transmitida por Cartoon Network. La…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2025/11/p11139718_b_v9_ab-900x506.jpeg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2025/11/p11139718_b_v9_ab.jpeg"
 imageAlt: "p11139718_b_v9_ab"
 date: "2025-12-12T09:00:00"
 year: 2025

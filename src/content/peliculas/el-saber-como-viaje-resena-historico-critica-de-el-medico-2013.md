@@ -1,7 +1,7 @@
 ---
 title: "El saber como viaje: Reseña histórico-crítica de “El Médico” (2013)."
 description: "Estrenada en 2013 bajo la dirección de Philipp Stölzl, El Médico (The Physician) adapta la célebre novela homónima de Noah Gordon (1986)."
-image: "https://scriptorium.com.ar/wp-content/uploads/2025/12/21058197_20131115130548712-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2025/12/21058197_20131115130548712.jpg"
 imageAlt: "21058197_20131115130548712"
 date: "2026-02-20T19:45:34"
 year: 2026

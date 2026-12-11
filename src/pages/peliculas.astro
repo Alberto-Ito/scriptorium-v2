@@ -11,6 +11,6 @@ const reviews = byDate(await getCollection('peliculas')).map(toCard);
 <Base title="Reseñas de series y películas – SCRIPTORIUM" contentType="Reseñas">
   <Hero title="Reseñas de series y películas" />
   <section class="mx-auto max-w-6xl px-5 py-16">
-    <CardGrid items={reviews} imageFit="contain" />
+    <CardGrid items={reviews} imageFit="natural" />
   </section>
 </Base>

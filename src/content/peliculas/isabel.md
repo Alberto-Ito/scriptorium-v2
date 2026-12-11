@@ -1,7 +1,7 @@
 ---
 title: "Isabel"
 description: "En septiembre de 2012, después de varios meses de espera, se estrenó la serie televisiva Isabel producida por Diagonal TV para Televisión Española (TVE). En este apasionante drama histórico se recrea…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/isabel_tv_series-141985918-large-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/isabel_tv_series-141985918-large.jpg"
 imageAlt: "Afiche promocional (2012)."
 date: "2018-10-28T02:37:04"
 year: 2018

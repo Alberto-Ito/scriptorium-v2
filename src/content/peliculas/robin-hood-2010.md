@@ -1,7 +1,7 @@
 ---
 title: "Robin Hood"
 description: "Al intentar analizar elementos que caractericen a la Edad Media en el ámbito cinematográfico, la elección de un film resulta compleja. Sin embargo, hemos encontrado en Robin Hood un exponente…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/robin-hood-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/robin-hood.jpg"
 imageAlt: "Afiche promocional de la pelìcula (2010)"
 date: "2018-10-28T01:42:02"
 year: 2018

@@ -1,7 +1,7 @@
 ---
 title: "La armada Brancaleone"
 description: "La armada Brancaleone es una comedia, estrenada en 1966, de uno de los directores más prolíficos del cine italiano: Mario Monicelli. En ella se muestra como un verdadero maestro de la sátira y la…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/brancaleone-poster.png-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/brancaleone-poster.png.jpg"
 imageAlt: "Detalle del poster promocional (1966)."
 date: "2018-12-25T19:05:11"
 year: 2018

@@ -1,7 +1,7 @@
 ---
 title: "The secret of Kells"
 description: "The secret of Kells (2009) es una extraordinaria película medieval de animación dirigida por Tomm Moore. En verdad, extraordinaria desde todos los puntos de observación. Fue creada por la empresa…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/kells-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/kells.jpg"
 imageAlt: "The Secret of Kells. Poster promocional."
 date: "2018-10-28T00:07:42"
 year: 2018

@@ -1,7 +1,7 @@
 ---
 title: "El Rey Arturo: la leyenda de la espada"
 description: "El Rey Arturo: La leyenda de la espada fue estrenada en 2017 y su argumento se centra en la transformación del personaje principal en el rey Arturo de la leyenda. La acción comienza cuando pequeño…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2020/01/king_arthur_legend_of_the_sword_poster_carta_jposters-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2020/01/king_arthur_legend_of_the_sword_poster_carta_jposters.jpg"
 imageAlt: "king_arthur_legend_of_the_sword_poster_carta_jposters"
 date: "2020-01-14T20:08:10"
 year: 2020

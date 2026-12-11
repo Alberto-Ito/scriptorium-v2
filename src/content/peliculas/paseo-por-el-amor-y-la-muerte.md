@@ -1,7 +1,7 @@
 ---
 title: "Paseo por el amor y la muerte"
 description: "Paseo por el amor y la muerte es una película romántica de 1969, ambientada en Francia del siglo XIV. Fue dirigida por el reconocido director norteamericano John Huston, quien se basó en la novela del…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/paseo-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/paseo.jpg"
 imageAlt: "Afiche promocional de la pelìcula (1969)."
 date: "2018-12-25T19:06:20"
 year: 2018

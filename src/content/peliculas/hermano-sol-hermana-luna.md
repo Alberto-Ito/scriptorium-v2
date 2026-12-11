@@ -1,7 +1,7 @@
 ---
 title: "Hermano sol, Hermana Luna"
 description: "Hay quienes aseguran que cuando se está ante la muerte es posible ver pasar escenas de la vida propia. Siguiendo esta primicia, Franco Zeffirelli abre su película Hermano sol, hermana luna."
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/DETALLE-HERMANO-SOL-900x506.png"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/DETALLE-HERMANO-SOL.png"
 imageAlt: "Detalle de afiche promocional de la pelìcula (1979)"
 date: "2018-10-28T00:50:18"
 year: 2018

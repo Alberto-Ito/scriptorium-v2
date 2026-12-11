@@ -1,7 +1,7 @@
 ---
 title: "El camino francés a Santiago de Compostela"
 description: "En la actualidad el desarrollo de las comunicaciones nos brindan múltiples herramientas para conocer la historia, una de las más difundidas son los documentales. Estos son un medio de rápida…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2019/09/318sUQ3ucmL-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/09/318sUQ3ucmL.jpg"
 imageAlt: "318sUQ3ucmL"
 date: "2019-09-16T20:09:03"
 year: 2019

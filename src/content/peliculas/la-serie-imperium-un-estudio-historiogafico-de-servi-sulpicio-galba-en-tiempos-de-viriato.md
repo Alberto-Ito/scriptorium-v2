@@ -1,7 +1,7 @@
 ---
 title: "La serie Imperium: un estudio historiogáfico de Servi Sulpicio Galba en tiempos de Viriato"
 description: "Continuación de la serie Hispania, la leyenda. Se emitió a comienzos de septiembre de 2012 por la cadena privada Antena 3. La serie ha sido dirigida, maquetada y producida por la empresa Bambú…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/1_m1-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/1_m1.jpg"
 imageAlt: "1_m1"
 date: "2019-10-05T17:27:57"
 year: 2019

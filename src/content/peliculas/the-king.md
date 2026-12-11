@@ -1,7 +1,7 @@
 ---
 title: "The King"
 description: "The King es un drama histórico que ofrece una reinterpretación de Henry IV (1596) y Henry V (1599), de William Shakespeare. El film fue presentado fuera de competencia en el Festival de Cine de…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2021/01/the-king-poster-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2021/01/the-king-poster.jpg"
 imageAlt: "the-king-poster"
 date: "2021-01-27T09:00:00"
 year: 2021

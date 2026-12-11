@@ -1,7 +1,7 @@
 ---
 title: "Vikingos"
 description: "Vikingos es un claro ejemplo del éxito que tuvieron en los últimos años las series televisivas de carácter dramático-históricas, contadas al mejor estilo Hollywood. En definitiva, la tradicional…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2019/06/511Ty51axRL-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/06/511Ty51axRL.jpg"
 imageAlt: "511Ty51axRL"
 date: "2019-06-05T23:07:12"
 year: 2019

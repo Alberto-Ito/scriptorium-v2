@@ -143,6 +143,10 @@ function findFirstImage(html: string): string | undefined {
   return html.match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i)?.[1];
 }
 
+function originalImageUrl(url: string): string {
+  return url.replace(/-900x506(?=\.[^.]+$)/, '');
+}
+
 function featuredImage(post: WordPressPost): string | undefined {
   const legacyPath = legacyFeaturedMedia[post.featured_media];
   if (legacyPath) return new URL(legacyPath, siteOrigin).href;
@@ -450,9 +454,12 @@ async function convertArticle(slug: string, context: ArticleContext, target: Edi
   const { body, firstImage } = await articleBody(post, context, target.basePath);
   const featuredThumbnail = context.thumbnails.get(post.id);
   const keptImage = kept('image')?.replace(/^"|"$/g, '');
-  const image = featuredThumbnail
+  const thumbnailImage = featuredThumbnail
     ? await uploadUrl(featuredThumbnail.url)
     : firstImage ?? keptImage ?? fallbackImage;
+  const image = target.category === 'Reseñas de Películas'
+    ? originalImageUrl(thumbnailImage)
+    : thumbnailImage;
   const author = kept('author');
   const legacyPage = kept('legacyPage');
 

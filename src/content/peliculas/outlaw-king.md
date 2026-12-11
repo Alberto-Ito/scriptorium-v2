@@ -1,7 +1,7 @@
 ---
 title: "Outlaw King"
 description: "Disponible en Netflix, Outlaw King (en español, Legítimo Rey[1]) retrata el levantamiento escocés liderado por Robert Bruce (interpretado por Chris Pine) como respuesta a las pretensiones de Eduardo I…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2019/09/MV5BMTc4MTU4YzEtODBiNC00NzA4LTg0NGItM2ZhZjZlNDFiNjJjXkEyXkFqcGdeQXVyMDM2NDM2MQ@@._V1_-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/09/MV5BMTc4MTU4YzEtODBiNC00NzA4LTg0NGItM2ZhZjZlNDFiNjJjXkEyXkFqcGdeQXVyMDM2NDM2MQ@@._V1_.jpg"
 imageAlt: "MV5BMTc4MTU4YzEtODBiNC00NzA4LTg0NGItM2ZhZjZlNDFiNjJjXkEyXkFqcGdeQXVyMDM2NDM2MQ@@._V1_"
 date: "2019-09-29T21:48:10"
 year: 2019

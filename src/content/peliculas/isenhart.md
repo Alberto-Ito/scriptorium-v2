@@ -1,7 +1,7 @@
 ---
 title: "Isenhart"
 description: "Diversos son los géneros bajo los cuales se la puede clasificar: thriller medieval – romántico – épico de aventuras, por lo que se torna complejo su encasillamiento en una sola temática. Concebido…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/09/203996-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/09/203996.jpg"
 imageAlt: "203996"
 date: "2018-09-23T18:48:50"
 year: 2018

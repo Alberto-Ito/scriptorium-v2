@@ -1,7 +1,7 @@
 ---
 title: "The Last Duel"
 description: "The Last Duel, estrenada en 2021 y dirigida por Ridley Scott, es una de las adaptaciones[1] del libro The Last Duel: A True Story of Trial by Combat in Medieval France de Eric Jager[2], publicado en…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2022/10/The-Last-Duel-012-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2022/10/The-Last-Duel-012.jpg"
 imageAlt: "The Last Duel 012"
 date: "2022-10-21T09:00:00"
 year: 2022

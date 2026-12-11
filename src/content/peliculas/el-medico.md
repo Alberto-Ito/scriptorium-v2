@@ -1,7 +1,7 @@
 ---
 title: "El Médico"
 description: "En 1986 el escritor estadounidense Noah Gordon, considerado como uno de los más prolíficos escritores de novela histórica a nivel mundial, publicó El Médico. Esta novela es la primera parte de una…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/el-medico-900x506.png"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/el-medico.png"
 imageAlt: "Poster promocional del estreno en Alemania."
 date: "2018-10-27T23:37:51"
 year: 2018

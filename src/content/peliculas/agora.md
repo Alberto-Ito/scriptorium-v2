@@ -1,7 +1,7 @@
 ---
 title: "Ágora"
 description: "Dirigida por Alejandro Amenábar y auspiciada por el Ministerio de Cultura de España, Ágora (2009) presenta al público aficionado una temática neurálgica de la historia de Occidente que…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/agora%C3%A7-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/10/agora%C3%A7.jpg"
 imageAlt: "Afiche promocional de la película (2009)."
 date: "2018-10-28T02:14:52"
 year: 2018

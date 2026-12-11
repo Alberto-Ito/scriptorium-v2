@@ -1,7 +1,7 @@
 ---
 title: "La serie Roma: un estudio historiográfico en la antigüedad"
 description: "Roma es una teleserie creada por una coproducción liderada por una cadena inglesa, B.B.C. y una norteamericana, H.B.O que son las encargadas de producir, filmar, maquetar y emitir con un presupuesto…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/09/s592-900x506.png"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/09/s592.png"
 imageAlt: "s592"
 date: "2018-09-23T19:16:03"
 year: 2018

@@ -1,7 +1,7 @@
 ---
 title: "Templario"
 description: "Durante la Tercera Cruzada entre 1190 y 1194, el Rey Juan I de Inglaterra, más conocido como “Juan sin tierra” intentó usurpar el trono de su hermano Ricardo Corazón de León, quien se encontraba…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2018/09/v1.bTsxMTE1NzQzMjtqOzE3OTA0OzEyMDA7MTQ4ODsyMDQ4-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2018/09/v1.bTsxMTE1NzQzMjtqOzE3OTA0OzEyMDA7MTQ4ODsyMDQ4.jpg"
 imageAlt: "v1.bTsxMTE1NzQzMjtqOzE3OTA0OzEyMDA7MTQ4ODsyMDQ4"
 date: "2018-10-06T17:43:55"
 year: 2018

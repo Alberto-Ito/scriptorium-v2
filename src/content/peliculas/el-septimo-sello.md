@@ -1,7 +1,7 @@
 ---
 title: "El séptimo sello"
 description: "Esta obra exquisita del director sueco Igmar Bergman,tiene una temática histórica que se sitúa en el siglo XIV en plenaexpansión de la peste negra. Todos los pilares que habían sostenido la mirada de…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/1529590863-460_2bb44fc3-selo-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/1529590863-460_2bb44fc3-selo.jpg"
 imageAlt: "1529590863-460_2bb44fc3-selo"
 date: "2019-10-05T15:30:56"
 year: 2019

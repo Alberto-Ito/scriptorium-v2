@@ -1,7 +1,7 @@
 ---
 title: "Viriato (1979): un comentario histórico del jefe lusitano"
 description: "Viriato, a principios de los años setenta, aparece como un proyecto audiovisual original orientado a la historia del jefe lusitano en el que el personaje principal es retratado como un bandido, un…"
-image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/cour31d-900x506.jpg"
+image: "https://scriptorium.com.ar/wp-content/uploads/2019/10/cour31d.jpg"
 imageAlt: "cour31d"
 date: "2019-10-05T17:34:40"
 year: 2019
