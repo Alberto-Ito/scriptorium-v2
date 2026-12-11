@@ -457,7 +457,7 @@ async function convertArticle(slug: string, context: ArticleContext, target: Edi
   const thumbnailImage = featuredThumbnail
     ? await uploadUrl(featuredThumbnail.url)
     : firstImage ?? keptImage ?? fallbackImage;
-  const image = target.category === 'Reseñas de Películas'
+  const image = ['Reseñas de Películas', 'Reseñas de Libros'].includes(target.category)
     ? originalImageUrl(thumbnailImage)
     : thumbnailImage;
   const author = kept('author');

@@ -3,7 +3,7 @@ const path=Astro.url.pathname;
 const nav=[['Quienes somos','/quienes-somos/'],['Publicaciones','/publicaciones/'],['Artículos','/category/articulos/'],['Reseñas de libros','/libros/'],['Reseñas de series y películas','/peliculas/'],['Call for papers','/callforpapers/'],['Contacto','/contacto/']];
 ---
 <header class="border-b border-black/10 bg-white">
- <div class="mx-auto flex max-w-7xl items-center justify-between gap-12 px-5 py-5">
+ <div class="relative mx-auto flex max-w-7xl items-center justify-between gap-12 px-5 py-5">
   <a href="/" class="flex shrink-0 items-center gap-3"><img src="https://scriptorium.com.ar/wp-content/uploads/2016/10/logo_scriptorium2.png" alt="Scriptorium" class="h-12 w-auto invert"/></a>
   <button id="menu" class="text-2xl xl:hidden" aria-label="Abrir menú" aria-expanded="false">☰</button>
   <nav id="nav" class="hidden xl:block"><ul class="flex items-center gap-6 text-[13px] uppercase tracking-wider">{nav.map(([n,h])=><li><a class:list={[path===h?'text-gold':'text-neutral-700','hover:text-gold']} href={h}>{n}</a></li>)}</ul></nav>
@@ -19,4 +19,9 @@ const nav=[['Quienes somos','/quienes-somos/'],['Publicaciones','/publicaciones/
  )}
  <script is:inline>document.querySelector('#menu')?.addEventListener('click',e=>{const n=document.querySelector('#nav');n?.classList.toggle('hidden');n?.classList.toggle('mobile-nav');e.currentTarget.setAttribute('aria-expanded',String(!n?.classList.contains('hidden')))})</script>
 </header>
-<style>.mobile-nav{display:block;padding:0 1.25rem 1rem}.mobile-nav ul{display:flex;flex-direction:column;align-items:flex-start;gap:.55rem}</style>
+<style>
+ @media (max-width:1279px){
+  .mobile-nav{position:absolute;top:100%;right:1.25rem;z-index:20;display:block;min-width:15rem;border:1px solid rgb(0 0 0/.1);background:white;padding:1rem 1.25rem;box-shadow:0 12px 24px rgb(0 0 0/.12)}
+  .mobile-nav ul{display:flex;flex-direction:column;align-items:flex-start;gap:.75rem}
+ }
+</style>
