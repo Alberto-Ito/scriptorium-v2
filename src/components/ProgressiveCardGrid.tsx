@@ -28,7 +28,7 @@ export default function ProgressiveCardGrid({items, variant='natural'}:Props) {
             <img src={item.image} alt="" loading="lazy" className={`w-full ${variant === 'portrait' ? 'h-full object-contain p-2' : 'h-auto'}`}/>
           </div>
           {variant === 'natural' && <p className="mt-4 text-xs uppercase tracking-wider text-gold">{item.category}</p>}
-          <h2 className={`${variant === 'portrait' ? 'mt-3 text-lg' : 'mt-1 text-xl'} leading-snug group-hover:text-gold`}>{item.title}</h2>
+          <h2 className={`${variant === 'portrait' ? 'mt-3' : 'mt-1'} text-xl leading-snug group-hover:text-gold`}>{item.title}</h2>
           {variant === 'natural' && item.excerpt && <p className="mt-2 text-sm text-neutral-600">{item.excerpt}</p>}
         </a>
       </article>)}
