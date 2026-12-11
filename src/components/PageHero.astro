@@ -1,4 +1,9 @@
 ---
 const {title}=Astro.props;
 ---
-<section class="bg-[#eeeae2] px-5 py-14 text-center"><h1 class="text-4xl md:text-5xl">{title}</h1></section>
+<section class="border-b border-black/5 bg-parchment/70">
+ <div class="mx-auto max-w-6xl px-5 py-9 md:py-11">
+  <div class="mb-4 h-1 w-10 rounded-full bg-gold"></div>
+  <h1 class="text-3xl leading-tight md:text-4xl">{title}</h1>
+ </div>
+</section>
