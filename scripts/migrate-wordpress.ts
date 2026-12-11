@@ -371,6 +371,9 @@ async function readIfExists(path: string): Promise<Buffer | undefined> {
 
 async function articleBody(post: WordPressPost, context: ArticleContext, basePath: string): Promise<{ body: string; firstImage?: string }> {
   let html = post.content.rendered
+    // WordPress usa secuencias de &nbsp; para sangrar párrafos. En Markdown,
+    // cuatro espacios al inicio convierten el texto en un bloque de código.
+    .replace(/(<p\b[^>]*>)(?:(?:&nbsp;|&#160;|\u00a0|[ \t\r\n])+)/gi, '$1')
     // Un enlace a la versión ampliada de la imagen no aporta: se conserva solo la imagen.
     .replace(/<a\b[^>]*href=["'][^"']*\/wp-content\/uploads\/[^"']*\.(?:jpe?g|png|gif|webp)["'][^>]*>(\s*<img\b[^>]*>\s*)<\/a>/gi, '$1')
     .replaceAll(`href="${post.link}#`, 'href="#');

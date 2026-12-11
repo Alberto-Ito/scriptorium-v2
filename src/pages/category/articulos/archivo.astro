@@ -18,7 +18,7 @@ for(const article of articles){
   <section class="mx-auto max-w-6xl px-5 py-16">
     <div class="mb-12 flex flex-wrap items-center justify-between gap-4">
       <p class="max-w-2xl text-neutral-600">Aquí podrás encontrar todos los artículos Scriptorium agrupados por año de publicación</p>
-      <a href="/category/articulos/" class="text-sm font-semibold uppercase tracking-wider text-gold hover:text-ink">Volver a artículos</a>
+      <a href="/category/articulos/" data-pagefind-ignore class="text-sm font-semibold uppercase tracking-wider text-gold hover:text-ink">Volver a artículos</a>
     </div>
     <div class="space-y-16">
       {[...groups].map(([year,entries])=><section aria-labelledby={`year-${year}`}>

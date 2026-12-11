@@ -27,11 +27,11 @@ Nos dirigimos al norte de Dinamarca para visitar los restos de un importante fue
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2020/11/En-el-Centro-Vikingo-de-Ribe-hay-actividades-de-recreacion-historica-1024x1024.jpg)
 
-    *En el Centro Vikingo de Ribe hay actividades de recreación histórica.*
+*En el Centro Vikingo de Ribe hay actividades de recreación histórica.*
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2020/11/El-grupo-de-viajeros-estudiantes-en-el-fuerte-de-Fyrkat-Dinamarca.jpg)
 
-    *El grupo de viajeros estudiantes en el fuerte de Fyrkat (Dinamarca)*
+*El grupo de viajeros estudiantes en el fuerte de Fyrkat (Dinamarca)*
 
 ## **Trelleborg y Copenhague**
 

@@ -21,15 +21,15 @@ Entre los siglos VI y XI, Rossano se encontró bajo el dominio bizantino, convir
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2022/02/thumbnail_2_medium-e1642271549880.jpg)
 
-    *La entrada de Jesús en Jerusalén. Miniatura del *Codex Purpureus Rossanensis**
+*La entrada de Jesús en Jerusalén. Miniatura del *Codex Purpureus Rossanensis**
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2022/02/thumbnail_5_medium.jpg)
 
-    *La última Cena y el lavatorio de los pies. Miniatura del *Codex Purpureus Rossanensis**
+*La última Cena y el lavatorio de los pies. Miniatura del *Codex Purpureus Rossanensis**
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2022/02/thumbnail_codex-purpureus-rossanensis-dettaglio-1024x808.jpg)
 
-    *Resurrección de Lázaro. Miniatura del *Codex Purpureus Rossanensis**
+*Resurrección de Lázaro. Miniatura del *Codex Purpureus Rossanensis**
 
 De esta manera, el siglo X fue el periodo de máximo poder y notoriedad para Rossano, lo cual le valió los títulos honoríficos de «La bizantina», «La Perla bizantina de Calabria», o incluso «La Rávena del sur», constituyendo un sitio de encuentro y síntesis de diferentes sensibilidades, un lugar de intercambio entre Oriente y Occidente, y un espacio ascético de intensa espiritualidad como plasman muchas construcciones religiosas de la ciudad erigidas durante el apogeo bizantino, como ocurre con la catedral de Rossano, en cuyo interior fue hallado el *Codex Purpureus Rossanensis* a mediados del siglo XIX, y en donde hasta el día de hoy se encuentra conservado.
 

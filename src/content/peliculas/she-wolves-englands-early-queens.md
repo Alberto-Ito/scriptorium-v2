@@ -45,11 +45,11 @@ El tercer y último episodio es sin duda el más polémico, lleno de inexactitud
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2020/11/Streathamladyjayne-1024x1024.jpg)
 
-    *<sup>Lady Jane Grey, <em>Streatham Portrait</em>, década de 1590, National Portrait Gallery, NPG 680.</sup>*
+*<sup>Lady Jane Grey, <em>Streatham Portrait</em>, década de 1590, National Portrait Gallery, NPG 680.</sup>*
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2020/11/677px-Anthonis_Mor_001.jpg)
 
-    *<sup>María I, Antonis Mor, 1554, Museo del Prado, Sala 056, P0210</sup>*
+*<sup>María I, Antonis Mor, 1554, Museo del Prado, Sala 056, P0210</sup>*
 
 La anteriormente mencionada es conocida sobre todo por su infructuoso reinado de apenas nueve días, lo que no logro entender es el calificativo inmerecido de *She-Wolves*, ella no fue nunca una mujer pretenciosa ni aspiraba al trono, de hecho, este “le llovió del cielo”, y ella no pudo rechazarlo aprisionada por las pretensiones familiares y la presión de la nobleza. En este sentido no concibo como la autora la califica como tal, si lo que pretende es dar una visión más acertada a la verdadera forma de ser de la reina. La segunda reina que se menciona es María Tudor (1516-1558), en el documental se narra su tumultuosa vida, sin embargo, se centra más en hechos anecdóticos, como su embarazo psicológico, por ejemplo, más que en analizar su desempeño como monarca, de la que apenas se le dedican unos minutos, pues en María Tudor se pierden las últimas esperanzas de instaurar el catolicismo en Inglaterra.
 

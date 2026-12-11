@@ -41,7 +41,7 @@ export default function LanguageTabs() {
 
   return (
     <div className="my-10 border border-neutral-300">
-      <div className="flex flex-wrap border-b border-neutral-300" role="tablist" aria-label="Idiomas">
+      <div data-pagefind-ignore className="flex flex-wrap border-b border-neutral-300" role="tablist" aria-label="Idiomas">
         {tabs.map((tab, index) => (
           <button
             key={tab.label}

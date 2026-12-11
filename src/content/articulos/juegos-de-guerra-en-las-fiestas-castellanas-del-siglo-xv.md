@@ -45,11 +45,11 @@ Por su parte, el juego de correr la sortija consiste en introducir la lanza, con
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2021/01/800px-Codex_Manesse_Heinrich_von_Breslau-800x1024.jpg)
 
-    *<sup><em>Codex Manesse</em>, Página 11, Duke Henryk IV probus of breslau. (1300-1340).</sup>*
+*<sup><em>Codex Manesse</em>, Página 11, Duke Henryk IV probus of breslau. (1300-1340).</sup>*
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2021/01/index.jpg)
 
-    *<sup>Los duques de Bretaña y Borbón en el torneo,<em> King René’s Tournament Book</em>, 1440-50.</sup>*
+*<sup>Los duques de Bretaña y Borbón en el torneo,<em> King René’s Tournament Book</em>, 1440-50.</sup>*
 
 Por último, vamos a hacer referencia a las corridas de toros, consideradas como algo peculiar de España y de un origen muy antiguo, aunque en la Edad Media eran, concretamente, lidias a caballo, acompañadas por otras diversiones con aquellos animales. Se trataba de alancear o rejonear al animal valiéndose de una garrocha, esperando al toro a que embistiera. Además del caballero, actuaban peones durante el encierro previo ayudando, así, a situar al animal en la posición adecuada y a lanzar cañas y a rematarlo. No faltaba el añadido de otras acciones, más o menos prohibidas, como azuzar perros contra los toros o, en algunas ocasiones, soltar algún otro animal<a id="_ftnref25" href="#_ftn25">[25]</a>.
 

@@ -49,11 +49,11 @@ Se trata no solo de la llegada y recepción de Carnal, del regocijo de aves, ins
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2021/01/rp2.png)
 
-    *<sup>Detalle de <em>Combate entre don Carnaval y doña</em></sup>*
+*<sup>Detalle de <em>Combate entre don Carnaval y doña</em></sup>*
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2021/01/rp3.png)
 
-    *<sup><em>Cuaresma</em>, de Pieter Brueghel el Viejo (1559)</sup>*
+*<sup><em>Cuaresma</em>, de Pieter Brueghel el Viejo (1559)</sup>*
 
 En el *Libro de buen amor*, el Arcipreste nos cuenta que “clérigos e legos e flaires e monjas e dueñas e joglares salieron a reçebir  a don Amor”<a id="_ftnref18" href="#_ftn18">[18]</a>. En procesión, en la calle rumbo a la plaza y en alabanza a los mencionados “emperadores”, desfilan hombres y mujeres de las órdenes del Císter, de San Benito, de Santiago, del Hospital, de Calatrava, Alcántara, San Bernardo, Santa Eulalia… y entonan con doble intención<a id="_ftnref19" href="#_ftn19">[19]</a>: “¡*Venite, exultemus! ¡Te, Amorem, laudemus! ¡Exultemus et letemur! ¡Benedictus qui venit!”<a id="_ftnref20" href="#_ftn20"><strong>[20]</strong></a>*.
 

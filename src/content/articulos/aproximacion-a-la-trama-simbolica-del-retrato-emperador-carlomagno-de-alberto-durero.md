@@ -48,7 +48,7 @@ Ailes, Marianne. «Charlemagne ‘father of Europe’: a European icon in the ma
 
 Beuchot, Mauricio. «Hacia una hermenéutica analgógico-icónica del símbolo», Sapientia, vol. 57 (2002).
 
-            Capdeville, Rubén. *Apreciación artística de* «*Emperador Carlomagno*» *de Alberto Durero.*
+Capdeville, Rubén. *Apreciación artística de* «*Emperador Carlomagno*» *de Alberto Durero.*
 
 Dupré, Louis. *Simbolismo religioso**.* Barcelona: Herder, 2014.
 

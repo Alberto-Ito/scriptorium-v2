@@ -34,7 +34,7 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
   };
 
   return <>
-    <div className="mb-8 flex flex-wrap items-end gap-4 border-y border-neutral-200 py-4">
+    <div data-pagefind-ignore className="mb-8 flex flex-wrap items-end gap-4 border-y border-neutral-200 py-4">
       <div className={`grid min-w-64 flex-1 gap-4 ${categories.length > 1 ? 'sm:grid-cols-2' : ''}`}>
         <label className="text-xs font-semibold uppercase tracking-wider text-neutral-700">
           Año
@@ -58,7 +58,7 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
       </div>
     </div>
 
-    {shown.length ? <div className="grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+    {shown.length ? <div data-pagefind-ignore className="grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
       {shown.map((item) => <article className="group" key={item.href}>
         <a href={item.href}>
           <div className="aspect-[16/9] overflow-hidden bg-neutral-100">
@@ -71,7 +71,7 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
       </article>)}
     </div> : <p className="py-14 text-center text-lg text-neutral-600">No hay artículos que coincidan con los filtros seleccionados.</p>}
 
-    <div className="mt-12 flex flex-wrap justify-center gap-3">
+    <div data-pagefind-ignore className="mt-12 flex flex-wrap justify-center gap-3">
       {shown.length < filtered.length && <button type="button" onClick={() => setLimit((value) => value + PAGE_SIZE)} className="rounded-xl bg-ink px-7 py-3 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-gold hover:text-black">Mostrar más</button>}
       <a href="/category/articulos/archivo/" className="rounded-xl border border-neutral-300 px-7 py-3 text-sm font-bold uppercase tracking-wider text-neutral-700 transition hover:border-gold hover:text-gold">Ver archivo completo</a>
     </div>

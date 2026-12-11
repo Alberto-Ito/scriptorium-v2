@@ -69,11 +69,11 @@ Erigida entre el siglo IV y V d.C. sobre los cimientos de las Saturnales de la a
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2021/01/Fra-Angelico-La-adoracion-de-los-Reyes-Magalos-Predela-de-La-Anunciacion.jpg)
 
-    *<sup><em>La Anunciación</em>. Fra Angélico. Museo del Prado (detalle).</sup>*
+*<sup><em>La Anunciación</em>. Fra Angélico. Museo del Prado (detalle).</sup>*
 
 -   ![](https://scriptorium.com.ar/wp-content/uploads/2021/01/Retablo-de-la-Virgen-y-San-Francisco-Museo-del-Prado.png)
 
-    *<sup><em>Retablo de la Virgen y San Francisco</em> – Museo del Prado</sup>*
+*<sup><em>Retablo de la Virgen y San Francisco</em> – Museo del Prado</sup>*
 
 Las fiestas habilitaban el goce de los sentidos y los excesos. En el reino de Castilla en el siglo XV, tanto Enrique IV como el Condestable Miguel Lucas de Iranzo ansiaban su puesta en marcha. Los espacios eran acondicionados y decorados al detalle con ornamentos y telas refinadas, la vestimenta se elegía y confeccionaba con días de antelación, se compraban especias, hierbas y alimentos exóticos y se mandaban a traer músicos, cantores y otros artistas de lugares lejanos. Todos eran bienvenidos sin importar las diferencias de origen o status social. Por unos días reinaba la paz, el descanso de las actividades cotidianas y la alegría de vivir y compartir.
 

@@ -2,7 +2,7 @@
 import Base from '../layouts/BaseLayout.astro';
 import Hero from '../components/PageHero.astro';
 ---
-<Base title="Búsqueda – SCRIPTORIUM" description="Búsqueda en los contenidos de Scriptorium.">
+<Base title="Búsqueda – SCRIPTORIUM" description="Búsqueda en los contenidos de Scriptorium." indexable={false}>
   <Hero title="BÚSQUEDA" />
   <section class="mx-auto max-w-5xl px-5 py-10 md:py-16" data-pagefind-ignore>
     <form id="advanced-search" role="search" class="space-y-6">
