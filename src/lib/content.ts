@@ -8,7 +8,7 @@ export const byDate=<T extends EditorialEntry>(entries:T[])=>entries.filter(e=>!
 export const toCard=(entry:EditorialEntry):Card=>({
   title:entry.data.title,
   image:entry.data.image,
-  excerpt:entry.data.description,
+  excerpt:entry.collection==='publicaciones'?undefined:entry.data.description,
   category:entry.data.category,
   href:`${basePath[entry.collection]}${entry.id}/`,
 });

@@ -19,9 +19,12 @@
 .content p { margin: 0 0 1.25rem; }
 .content h2 { margin: 2rem 0 1rem; font-size: 1.75rem; }
 .content a { color: var(--color-gold); }
+.content > :first-child { margin-top: 0; }
 .content ul { margin: 0 0 1.25rem; padding-left: 1.5rem; list-style: disc; }
 .content ul ul { margin: .45rem 0 .75rem; padding-left: 2rem; list-style: circle; }
 .content li { margin: .25rem 0; }
+.content .tag-list { margin: 0; padding-left: 0; list-style: none; }
+.content .tag-list li { margin: 0; }
 
 .back-to-top {
   position: fixed;

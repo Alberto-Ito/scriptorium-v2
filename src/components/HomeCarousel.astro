@@ -1,14 +1,14 @@
 ---
 import type {Card} from '../data/content';
 
-const {items}=Astro.props as {items:Card[]};
+const {items,moreHref,moreLabel,imageFit='cover'}=Astro.props as {items:Card[];moreHref:string;moreLabel:string;imageFit?:'cover'|'contain'|'natural'};
 const fallback=(category?:string)=>category==='Artículos'?'/category/articulos/':category==='Reseñas de Libros'?'/libros/':'/publicaciones/';
 ---
 <div class="home-carousel" data-carousel data-pagefind-ignore>
  <div class="home-carousel__track" data-carousel-track>
   {items.map(item=><article class="home-carousel__slide group" data-carousel-slide>
    <a href={item.href??fallback(item.category)}>
-    <div class="aspect-[16/9] overflow-hidden bg-neutral-100"><img src={item.image} alt="" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105"/></div>
+    <div class:list={['overflow-hidden bg-neutral-100',imageFit==='cover'?'aspect-[16/9]':imageFit==='contain'?'aspect-[3/4]':'']}><img src={item.image} alt="" loading="lazy" class:list={['w-full transition duration-500',imageFit==='natural'?'h-auto':`h-full ${imageFit==='contain'?'object-contain p-2':'object-cover group-hover:scale-105'}`]}/></div>
     <p class="mt-4 text-xs uppercase tracking-wider text-gold">{item.category}</p>
     <h3 class="mt-1 text-xl leading-snug group-hover:text-gold">{item.title}</h3>
     {item.excerpt&&<p class="mt-2 text-sm text-neutral-600">{item.excerpt}</p>}
@@ -20,6 +20,7 @@ const fallback=(category?:string)=>category==='Artículos'?'/category/articulos/
  <div class="home-carousel__dots" aria-label="Elegir elemento del carrusel">
   {items.map((_,index)=><button type="button" data-carousel-dot={index} aria-label={`Ver elemento ${index+1}`} aria-current={index===0?'true':undefined}></button>)}
  </div>
+ <div class="mt-10 text-center"><a href={moreHref} class="inline-block rounded-xl bg-gold px-7 py-3 font-bold uppercase tracking-wider text-black transition hover:bg-ink hover:text-white">{moreLabel}</a></div>
 </div>
 
 <script>

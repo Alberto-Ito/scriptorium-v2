@@ -35,8 +35,7 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
 
   return <>
     <div className="mb-4 md:mb-6">
-      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-        <h1 className="text-2xl leading-tight md:text-3xl">Artículos</h1>
+      <div className="flex flex-wrap items-center justify-end gap-x-4 gap-y-2">
         <div data-pagefind-ignore className="flex max-w-full flex-wrap gap-2">
           <select aria-label="Año" value={year} onChange={(event) => update(setYear)(event.target.value)} className="min-h-11 max-w-full rounded-xl border border-neutral-300 bg-white px-3 text-sm text-ink focus-visible:outline-2 focus-visible:outline-gold">
             <option value="">Todos los años</option>
