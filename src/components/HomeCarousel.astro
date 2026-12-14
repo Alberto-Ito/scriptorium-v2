@@ -1,0 +1,55 @@
+---
+import type {Card} from '../data/content';
+
+const {items}=Astro.props as {items:Card[]};
+const fallback=(category?:string)=>category==='Artículos'?'/category/articulos/':category==='Reseñas de Libros'?'/libros/':'/publicaciones/';
+---
+<div class="home-carousel" data-carousel data-pagefind-ignore>
+ <div class="home-carousel__track" data-carousel-track>
+  {items.map(item=><article class="home-carousel__slide group" data-carousel-slide>
+   <a href={item.href??fallback(item.category)}>
+    <div class="aspect-[16/9] overflow-hidden bg-neutral-100"><img src={item.image} alt="" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105"/></div>
+    <p class="mt-4 text-xs uppercase tracking-wider text-gold">{item.category}</p>
+    <h3 class="mt-1 text-xl leading-snug group-hover:text-gold">{item.title}</h3>
+    {item.excerpt&&<p class="mt-2 text-sm text-neutral-600">{item.excerpt}</p>}
+   </a>
+  </article>)}
+ </div>
+ <button class="home-carousel__arrow home-carousel__arrow--prev" type="button" data-carousel-prev aria-label="Ver elemento anterior">‹</button>
+ <button class="home-carousel__arrow home-carousel__arrow--next" type="button" data-carousel-next aria-label="Ver elemento siguiente">›</button>
+ <div class="home-carousel__dots" aria-label="Elegir elemento del carrusel">
+  {items.map((_,index)=><button type="button" data-carousel-dot={index} aria-label={`Ver elemento ${index+1}`} aria-current={index===0?'true':undefined}></button>)}
+ </div>
+</div>
+
+<script>
+ const carousels=document.querySelectorAll<HTMLElement>('[data-carousel]');
+ carousels.forEach(carousel=>{
+  const track=carousel.querySelector<HTMLElement>('[data-carousel-track]');
+  const slides=Array.from(carousel.querySelectorAll<HTMLElement>('[data-carousel-slide]'));
+  const dots=Array.from(carousel.querySelectorAll<HTMLButtonElement>('[data-carousel-dot]'));
+  const previous=carousel.querySelector<HTMLButtonElement>('[data-carousel-prev]');
+  const next=carousel.querySelector<HTMLButtonElement>('[data-carousel-next]');
+  if(!track||slides.length===0)return;
+
+  let current=0;
+  const show=(index:number)=>{
+   current=(index+slides.length)%slides.length;
+   slides[current].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'});
+  };
+  const update=()=>{
+   const width=track.clientWidth;
+   if(!width)return;
+   current=Math.max(0,Math.min(slides.length-1,Math.round(track.scrollLeft/width)));
+   dots.forEach((dot,index)=>index===current?dot.setAttribute('aria-current','true'):dot.removeAttribute('aria-current'));
+  };
+  previous?.addEventListener('click',()=>show(current-1));
+  next?.addEventListener('click',()=>show(current+1));
+  dots.forEach((dot,index)=>dot.addEventListener('click',()=>show(index)));
+  let frame=0;
+  track.addEventListener('scroll',()=>{
+   cancelAnimationFrame(frame);
+   frame=requestAnimationFrame(update);
+  },{passive:true});
+ });
+</script>

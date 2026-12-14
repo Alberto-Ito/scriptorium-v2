@@ -19,3 +19,62 @@
 .content p { margin: 0 0 1.25rem; }
 .content h2 { margin: 2rem 0 1rem; font-size: 1.75rem; }
 .content a { color: var(--color-gold); }
+.content ul { margin: 0 0 1.25rem; padding-left: 1.5rem; list-style: disc; }
+.content ul ul { margin: .45rem 0 .75rem; padding-left: 2rem; list-style: circle; }
+.content li { margin: .25rem 0; }
+
+.back-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 50;
+  display: grid;
+  width: 3.25rem;
+  height: 3.25rem;
+  place-items: center;
+  border: 2px solid #555;
+  border-radius: 9999px;
+  background: rgb(255 255 255 / .92);
+  color: #444;
+  font-size: 1.5rem;
+  line-height: 1;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(.75rem);
+  transition: opacity .2s ease, transform .2s ease, background-color .2s ease;
+}
+.back-to-top--visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+.back-to-top:hover { background: white; color: #111; }
+
+.home-carousel { position: relative; }
+.home-carousel__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.home-carousel__track::-webkit-scrollbar { display: none; }
+.home-carousel__slide { min-width: 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+.home-carousel__arrow {
+  position: absolute;
+  top: 5rem;
+  z-index: 2;
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border: 2px solid #aaa;
+  border-radius: 9999px;
+  background: rgb(255 255 255 / .9);
+  color: #777;
+  font-size: 2rem;
+  line-height: 1;
+}
+.home-carousel__arrow--prev { left: -.85rem; }
+.home-carousel__arrow--next { right: -.85rem; }
+.home-carousel__dots { display: flex; justify-content: center; gap: .65rem; margin-top: 1.5rem; }
+.home-carousel__dots button { width: .8rem; height: .8rem; border-radius: 9999px; background: #aaa; }
+.home-carousel__dots button[aria-current="true"] { outline: 2px solid #999; outline-offset: 3px; background: white; }
+
+@media (min-width: 640px) {
+  .home-carousel__track { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3rem 1.75rem; overflow: visible; }
+  .home-carousel__slide { min-width: 0; }
+  .home-carousel__slide a { pointer-events: auto; }
+  .home-carousel__arrow,.home-carousel__dots { display: none; }
+}
+@media (min-width: 1024px) { .home-carousel__track { grid-template-columns: repeat(3,minmax(0,1fr)); } }
