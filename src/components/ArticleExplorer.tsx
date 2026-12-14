@@ -34,27 +34,25 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
   };
 
   return <>
-    <div data-pagefind-ignore className="mb-8 flex flex-wrap items-end gap-4 border-y border-neutral-200 py-4">
-      <div className={`grid min-w-64 flex-1 gap-4 ${categories.length > 1 ? 'sm:grid-cols-2' : ''}`}>
-        <label className="text-xs font-semibold uppercase tracking-wider text-neutral-700">
-          Año
-          <select value={year} onChange={(event) => update(setYear)(event.target.value)} className="mt-1.5 block w-full border border-neutral-300 bg-white px-4 py-2.5 text-sm font-normal normal-case tracking-normal">
+    <div className="mb-4 md:mb-6">
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+        <h1 className="text-2xl leading-tight md:text-3xl">Artículos</h1>
+        <div data-pagefind-ignore className="flex max-w-full flex-wrap gap-2">
+          <select aria-label="Año" value={year} onChange={(event) => update(setYear)(event.target.value)} className="min-h-11 max-w-full rounded-xl border border-neutral-300 bg-white px-3 text-sm text-ink focus-visible:outline-2 focus-visible:outline-gold">
             <option value="">Todos los años</option>
             {years.map((value) => <option key={value} value={value}>{value}</option>)}
             {items.some((item) => !item.year) && <option value="sin-fecha">Sin fecha</option>}
           </select>
-        </label>
-        {categories.length > 1 && <label className="text-xs font-semibold uppercase tracking-wider text-neutral-700">
-          Categoría
-          <select value={category} onChange={(event) => update(setCategory)(event.target.value)} className="mt-1.5 block w-full border border-neutral-300 bg-white px-4 py-2.5 text-sm font-normal normal-case tracking-normal">
+        {categories.length > 1 &&
+          <select aria-label="Categoría" value={category} onChange={(event) => update(setCategory)(event.target.value)} className="min-h-11 max-w-full rounded-xl border border-neutral-300 bg-white px-3 text-sm text-ink focus-visible:outline-2 focus-visible:outline-gold">
             <option value="">Todas las categorías</option>
             {categories.map((value) => <option key={value} value={value}>{value}</option>)}
-          </select>
-        </label>}
+          </select>}
+        </div>
       </div>
-      <div className="flex min-h-10 items-center gap-4 text-sm text-neutral-600" aria-live="polite">
-        <span>{filtered.length} {filtered.length === 1 ? 'artículo' : 'artículos'}</span>
-        {hasFilters && <button type="button" onClick={() => {setYear(''); setCategory(''); setLimit(PAGE_SIZE)}} className="font-semibold uppercase tracking-wider text-gold hover:text-ink">Limpiar</button>}
+      <div data-pagefind-ignore className="mt-1 flex items-center justify-between gap-3 text-sm text-neutral-600">
+        <span aria-live="polite">{filtered.length} {filtered.length === 1 ? 'artículo' : 'artículos'}</span>
+        {hasFilters && <button type="button" onClick={() => {setYear(''); setCategory(''); setLimit(PAGE_SIZE)}} className="min-h-11 px-2 font-semibold text-ink underline underline-offset-4">Limpiar</button>}
       </div>
     </div>
 
