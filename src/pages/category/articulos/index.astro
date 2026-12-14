@@ -1,7 +1,6 @@
 ---
 import {getCollection} from 'astro:content';
 import Base from '../../../layouts/BaseLayout.astro';
-import Hero from '../../../components/PageHero.astro';
 import ArticleExplorer from '../../../components/ArticleExplorer';
 const articles=(await getCollection('articulos',({data})=>!data.draft))
   .sort((a,b)=>(b.data.date?.valueOf()??b.data.order)-(a.data.date?.valueOf()??a.data.order))
@@ -15,8 +14,5 @@ const articles=(await getCollection('articulos',({data})=>!data.draft))
   }));
 ---
 <Base title="Artículos – SCRIPTORIUM" contentType="Artículos">
-  <Hero title="Artículos"/>
-  <section class="mx-auto max-w-6xl px-5 py-16">
-    <ArticleExplorer items={articles} client:load/>
-  </section>
+  <ArticleExplorer items={articles} client:load/>
 </Base>

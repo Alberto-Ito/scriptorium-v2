@@ -34,8 +34,11 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
   };
 
   return <>
-    <div className="mb-4 md:mb-6">
-      <div className="flex flex-wrap items-center justify-end gap-x-4 gap-y-2">
+    <header className="border-b border-black/5 bg-parchment/70">
+      <div className="mx-auto max-w-6xl px-5 py-5 md:py-6">
+        <div className="mb-2.5 h-0.5 w-8 rounded-full bg-gold"></div>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <h1 className="text-2xl leading-tight md:text-3xl">Artículos</h1>
         <div data-pagefind-ignore className="flex max-w-full flex-wrap gap-2">
           <select aria-label="Año" value={year} onChange={(event) => update(setYear)(event.target.value)} className="min-h-11 max-w-full rounded-xl border border-neutral-300 bg-white px-3 text-sm text-ink focus-visible:outline-2 focus-visible:outline-gold">
             <option value="">Todos los años</option>
@@ -49,6 +52,11 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
           </select>}
         </div>
       </div>
+      </div>
+    </header>
+
+    <section className="mx-auto max-w-6xl px-5 py-12 md:py-16">
+    <div className="mb-4 md:mb-6">
       <div data-pagefind-ignore className="mt-1 flex items-center justify-between gap-3 text-sm text-neutral-600">
         <span aria-live="polite">{filtered.length} {filtered.length === 1 ? 'artículo' : 'artículos'}</span>
         {hasFilters && <button type="button" onClick={() => {setYear(''); setCategory(''); setLimit(PAGE_SIZE)}} className="min-h-11 px-2 font-semibold text-ink underline underline-offset-4">Limpiar</button>}
@@ -72,5 +80,6 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
       {shown.length < filtered.length && <button type="button" onClick={() => setLimit((value) => value + PAGE_SIZE)} className="rounded-xl bg-ink px-7 py-3 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-gold hover:text-black">Mostrar más</button>}
       <a href="/category/articulos/archivo/" className="rounded-xl border border-neutral-300 px-7 py-3 text-sm font-bold uppercase tracking-wider text-neutral-700 transition hover:border-gold hover:text-gold">Ver archivo completo</a>
     </div>
+    </section>
   </>;
 }

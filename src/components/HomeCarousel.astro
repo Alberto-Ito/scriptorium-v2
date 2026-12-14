@@ -20,7 +20,7 @@ const fallback=(category?:string)=>category==='Artículos'?'/category/articulos/
  <div class="home-carousel__dots" aria-label="Elegir elemento del carrusel">
   {items.map((_,index)=><button type="button" data-carousel-dot={index} aria-label={`Ver elemento ${index+1}`} aria-current={index===0?'true':undefined}></button>)}
  </div>
- <div class="mt-8 text-center"><a href={moreHref} class="inline-block rounded-xl bg-gold px-7 py-3 font-bold uppercase tracking-wider text-black transition hover:bg-ink hover:text-white">{moreLabel}</a></div>
+ <div class="mt-8 text-center"><a href={moreHref} class="cta-link">{moreLabel}</a></div>
 </div>
 
 <script>
