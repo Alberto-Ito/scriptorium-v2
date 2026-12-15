@@ -3,7 +3,7 @@ const path=Astro.url.pathname;
 const nav=[['Quienes somos','/quienes-somos/'],['Publicaciones','/publicaciones/'],['Artículos','/category/articulos/'],['Reseñas de libros','/libros/'],['Reseñas de series y películas','/peliculas/'],['Call for papers','/callforpapers/'],['Contacto','/contacto/']];
 ---
 <header class="border-b border-black/10 bg-white">
- <div class="relative mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2 md:gap-10 md:py-4">
+ <div class="relative mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-2 md:gap-10 md:py-4">
   <a href="/" class="flex min-w-0 items-center xl:shrink-0"><img src="https://scriptorium.com.ar/wp-content/uploads/2016/10/logo_scriptorium2.png" alt="Scriptorium" class="h-auto w-44 invert md:w-auto md:h-11"/></a>
   <button id="menu" class="flex size-10 items-center justify-center rounded-xl border border-neutral-200 text-ink transition hover:border-gold hover:text-gold xl:hidden" aria-label="Abrir menú" aria-expanded="false"><svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <div id="desktop-controls" class="hidden min-w-0 items-center gap-5 xl:flex">
@@ -23,7 +23,7 @@ const nav=[['Quienes somos','/quienes-somos/'],['Publicaciones','/publicaciones/
  </div>
  {path !== '/buscar/' && (
   <div id="header-search-panel" class="border-t border-black/5 bg-neutral-50/80 xl:hidden">
-   <form action="/buscar/" method="get" role="search" class="mx-auto flex max-w-7xl px-5 py-1.5 md:py-3">
+   <form action="/buscar/" method="get" role="search" class="mx-auto flex max-w-6xl px-5 py-1.5 md:py-3">
     <label for="header-search" class="sr-only">Buscar en Scriptorium</label>
     <div class="group flex min-w-0 flex-1 items-center rounded-2xl border border-neutral-200 bg-white p-1 shadow-sm transition focus-within:border-gold focus-within:shadow-md">
      <svg viewBox="0 0 24 24" class="ml-3 size-4 shrink-0 text-neutral-400 group-focus-within:text-gold" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
