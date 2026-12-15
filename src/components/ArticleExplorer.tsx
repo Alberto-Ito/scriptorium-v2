@@ -26,7 +26,6 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
     && (!category || item.category === category)
   );
   const shown = filtered.slice(0, limit);
-  const hasFilters = Boolean(year || category);
 
   const update = (setter:(value:string)=>void) => (value:string) => {
     setter(value);
@@ -56,13 +55,6 @@ export default function ArticleExplorer({items}:{items:ArticleItem[]}) {
     </header>
 
     <section className="mx-auto max-w-6xl px-5 py-12 md:py-16">
-    <div className="mb-4 md:mb-6">
-      <div data-pagefind-ignore className="mt-1 flex items-center justify-between gap-3 text-sm text-neutral-600">
-        <span aria-live="polite">{filtered.length} {filtered.length === 1 ? 'artículo' : 'artículos'}</span>
-        {hasFilters && <button type="button" onClick={() => {setYear(''); setCategory(''); setLimit(PAGE_SIZE)}} className="min-h-11 px-2 font-semibold text-ink underline underline-offset-4">Limpiar</button>}
-      </div>
-    </div>
-
     {shown.length ? <div data-pagefind-ignore className="grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
       {shown.map((item) => <article className="group" key={item.href}>
         <a href={item.href}>

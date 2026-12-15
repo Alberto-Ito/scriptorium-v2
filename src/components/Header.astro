@@ -6,10 +6,17 @@ const nav=[['Quienes somos','/quienes-somos/'],['Publicaciones','/publicaciones/
  <div class="relative mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2 md:gap-10 md:py-4">
   <a href="/" class="flex min-w-0 items-center xl:shrink-0"><img src="https://scriptorium.com.ar/wp-content/uploads/2016/10/logo_scriptorium2.png" alt="Scriptorium" class="h-auto w-44 invert md:w-auto md:h-11"/></a>
   <button id="menu" class="flex size-10 items-center justify-center rounded-xl border border-neutral-200 text-ink transition hover:border-gold hover:text-gold xl:hidden" aria-label="Abrir menú" aria-expanded="false"><svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <nav id="nav" class="hidden xl:block"><ul class="flex items-center gap-6 text-[13px] uppercase tracking-wider">{nav.map(([n,h])=><li><a class:list={[path===h?'text-gold':'text-neutral-700','hover:text-gold']} href={h}>{n}</a></li>)}</ul></nav>
+  <div class="hidden items-center gap-5 xl:flex">
+   <nav id="nav"><ul class="flex items-center gap-6 text-[13px] uppercase tracking-wider">{nav.map(([n,h])=><li><a class:list={[path===h?'text-gold':'text-neutral-700','hover:text-gold']} href={h}>{n}</a></li>)}</ul></nav>
+   {path !== '/buscar/' && (
+    <button id="search-toggle" type="button" class="flex size-10 shrink-0 items-center justify-center rounded-full text-neutral-700 transition hover:bg-gold/10 hover:text-gold" aria-label="Abrir búsqueda" aria-expanded="false" aria-controls="header-search-panel">
+     <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    </button>
+   )}
+  </div>
  </div>
  {path !== '/buscar/' && (
-  <div class="border-t border-black/5 bg-neutral-50/80">
+  <div id="header-search-panel" class="border-t border-black/5 bg-neutral-50/80">
    <form action="/buscar/" method="get" role="search" class="mx-auto flex max-w-7xl px-5 py-1.5 md:py-3">
     <label for="header-search" class="sr-only">Buscar en Scriptorium</label>
     <div class="group flex min-w-0 flex-1 items-center rounded-2xl border border-neutral-200 bg-white p-1 shadow-sm transition focus-within:border-gold focus-within:shadow-md">
@@ -20,11 +27,18 @@ const nav=[['Quienes somos','/quienes-somos/'],['Publicaciones','/publicaciones/
    </form>
   </div>
  )}
- <script is:inline>document.querySelector('#menu')?.addEventListener('click',e=>{const n=document.querySelector('#nav');n?.classList.toggle('hidden');n?.classList.toggle('mobile-nav');e.currentTarget.setAttribute('aria-expanded',String(!n?.classList.contains('hidden')))})</script>
+ <script is:inline>
+  document.querySelector('#menu')?.addEventListener('click',e=>{const n=document.querySelector('#nav');n?.classList.toggle('hidden');n?.classList.toggle('mobile-nav');e.currentTarget.setAttribute('aria-expanded',String(!n?.classList.contains('hidden')))})
+  document.querySelector('#search-toggle')?.addEventListener('click',e=>{const panel=document.querySelector('#header-search-panel');const open=panel?.classList.toggle('search-open')??false;e.currentTarget.setAttribute('aria-expanded',String(open));e.currentTarget.setAttribute('aria-label',open?'Cerrar búsqueda':'Abrir búsqueda');if(open)panel?.querySelector('input')?.focus()})
+ </script>
 </header>
 <style>
  @media (max-width:1279px){
   .mobile-nav{position:absolute;top:100%;right:1.25rem;z-index:20;display:block;min-width:15rem;border:1px solid rgb(0 0 0/.1);background:white;padding:1rem 1.25rem;box-shadow:0 12px 24px rgb(0 0 0/.12)}
   .mobile-nav ul{display:flex;flex-direction:column;align-items:flex-start;gap:.75rem}
+ }
+ @media (min-width:1280px){
+  #header-search-panel{display:none}
+  #header-search-panel.search-open{display:block}
  }
 </style>
