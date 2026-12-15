@@ -1,7 +1,7 @@
 ---
 import {getCollection} from 'astro:content';
-import Base from '../layouts/BaseLayout.astro'; import Hero from '../components/PageHero.astro'; import ProgressiveCardGrid from '../components/ProgressiveCardGrid';
+import Base from '../layouts/BaseLayout.astro'; import ProgressiveCardGrid from '../components/ProgressiveCardGrid';
 import {byDate,toCard} from '../lib/content';
 const publications=byDate(await getCollection('publicaciones')).map(toCard).map(x=>({...x,href:x.href!}));
 ---
-<Base title="Publicaciones – SCRIPTORIUM"><Hero title="Publicaciones"/><section class="mx-auto max-w-6xl px-5 py-10 md:py-16"><ProgressiveCardGrid client:load items={publications} variant="portrait" filters={['Scriptorium','Desde las cátedras']}/></section></Base>
+<Base title="Publicaciones – SCRIPTORIUM"><ProgressiveCardGrid client:load items={publications} variant="portrait" title="Publicaciones" filters={['Scriptorium','Desde las cátedras']}/></Base>

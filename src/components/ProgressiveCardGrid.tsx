@@ -12,12 +12,13 @@ type Props = {
   items: Item[];
   variant?: 'portrait'|'natural';
   filters?: string[];
+  title?: string;
 };
 
 const PAGE_SIZE = 12;
 const fallback = (category?:string) => category === 'Reseñas de Libros' ? '/libros/' : '/publicaciones/';
 
-export default function ProgressiveCardGrid({items, variant='natural', filters=[]}:Props) {
+export default function ProgressiveCardGrid({items, variant='natural', filters=[], title}:Props) {
   const [limit, setLimit] = useState(PAGE_SIZE);
   const [activeFilter, setActiveFilter] = useState('');
   const filteredItems = activeFilter ? items.filter((item) => item.category === activeFilter) : items;
@@ -28,13 +29,7 @@ export default function ProgressiveCardGrid({items, variant='natural', filters=[
     setLimit(PAGE_SIZE);
   };
 
-  return <>
-    {filters.length > 0 && <div data-pagefind-ignore className="mb-10 flex justify-center md:mb-14">
-      <div className="flex max-w-full gap-1 overflow-x-auto border-b border-neutral-200 px-1" role="group" aria-label="Filtrar publicaciones por tipo">
-        <button type="button" onClick={() => selectFilter('')} aria-pressed={!activeFilter} className={`shrink-0 border-b-2 px-4 py-3 text-sm font-medium transition md:px-6 md:text-base ${!activeFilter ? 'border-gold text-ink' : 'border-transparent text-neutral-500 hover:text-ink'}`}>Todas</button>
-        {filters.map((filter) => <button key={filter} type="button" onClick={() => selectFilter(filter)} aria-pressed={activeFilter === filter} className={`shrink-0 border-b-2 px-4 py-3 text-sm font-medium transition md:px-6 md:text-base ${activeFilter === filter ? 'border-gold text-ink' : 'border-transparent text-neutral-500 hover:text-ink'}`}>{filter}</button>)}
-      </div>
-    </div>}
+  const grid = <>
     <div data-pagefind-ignore className="grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
       {shown.map((item) => <article className="group" key={item.href ?? item.title}>
         <a href={item.href ?? fallback(item.category)}>
@@ -51,4 +46,22 @@ export default function ProgressiveCardGrid({items, variant='natural', filters=[
       <button type="button" onClick={() => setLimit((value) => value + PAGE_SIZE)} className="rounded-xl bg-ink px-7 py-3 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-gold hover:text-black">Mostrar más</button>
     </div>}
   </>;
+
+  if (title) return <>
+    <header className="border-b border-black/5 bg-parchment/70">
+      <div className="mx-auto max-w-6xl px-5 py-5 md:py-6">
+        <div className="mb-2.5 h-0.5 w-8 rounded-full bg-gold"></div>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <h1 className="text-2xl leading-tight md:text-3xl">{title}</h1>
+          {filters.length > 0 && <select data-pagefind-ignore aria-label="Tipo de publicación" value={activeFilter} onChange={(event) => selectFilter(event.target.value)} className="min-h-11 max-w-full rounded-xl border border-neutral-300 bg-white px-3 text-sm text-ink focus-visible:outline-2 focus-visible:outline-gold">
+            <option value="">Todas las publicaciones</option>
+            {filters.map((filter) => <option key={filter} value={filter}>{filter}</option>)}
+          </select>}
+        </div>
+      </div>
+    </header>
+    <section className="mx-auto max-w-6xl px-5 py-12 md:py-16">{grid}</section>
+  </>;
+
+  return grid;
 }
